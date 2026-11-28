@@ -1,16 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.58",
+  "version": "6.59",
   "major": 6,
-  "minor": 58,
-  "counter": 658,
+  "minor": 59,
+  "counter": 659,
   "date": "28 November 2026",
   "notes": [
-    "Fixed: a project could not be saved after Auto Align had placed sheets of other levels or twin sheets"
+    "Lettered levels (A to Z, A at the ground) are read from the drawing titles",
+    "The key plan joins the building frame and shows under the sheets in 3D",
+    "When lettered and numbered levels mix, the Stacked View asks you once how to stack them"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.58/Eagleview-Setup-6.58.exe",
-  "sha256": "82c51a21d605defc181f52cea4017171a771859fc38605af042a4968645883f8",
-  "sizeBytes": 156409451,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.59/Eagleview-Setup-6.59.exe",
+  "sha256": "0efad416a6cef2c2c9f79bbb4984f9f2047e85f9861cab5797a21e719c3dc12f",
+  "sizeBytes": 156397969,
   "mandatory": false
 }
