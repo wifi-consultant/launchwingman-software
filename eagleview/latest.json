@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.59",
+  "version": "6.60",
   "major": 6,
-  "minor": 59,
-  "counter": 659,
-  "date": "28 November 2026",
+  "minor": 60,
+  "counter": 660,
+  "date": "29 November 2026",
   "notes": [
-    "Lettered levels (A to Z, A at the ground) are read from the drawing titles",
-    "The key plan joins the building frame and shows under the sheets in 3D",
-    "When lettered and numbered levels mix, the Stacked View asks you once how to stack them"
+    "Auto Align places sheets at their printed scale; projects aligned before are re-aligned once, more accurately",
+    "Fixed: sheets of other levels were never placed in the installed app (they are now, a few minutes after a project opens)",
+    "Sheets of other levels drawn on the same base line up with each other exactly"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.59/Eagleview-Setup-6.59.exe",
-  "sha256": "0efad416a6cef2c2c9f79bbb4984f9f2047e85f9861cab5797a21e719c3dc12f",
-  "sizeBytes": 156397969,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.60/Eagleview-Setup-6.60.exe",
+  "sha256": "70e887e7787a50afcd10f16b433891c77a2bf8e6cb7f18c38870dac6fdb21c57",
+  "sizeBytes": 156447033,
   "mandatory": false
 }
