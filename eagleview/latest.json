@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.63",
+  "version": "6.64",
   "major": 6,
-  "minor": 63,
-  "counter": 663,
+  "minor": 64,
+  "counter": 664,
   "date": "29 November 2026",
   "notes": [
-    "Auto Align now proves every placed sheet against its neighbours at full size and evens out small differences; a sheet its neighbours agree is misplaced is moved, a doubtful one is left",
-    "Levels are read from the drawings: in a building lettered A to F, Level G is the letter after F (not Ground), and the level order follows the drawing numbers",
-    "3D view: an object is never drawn in the air; it stands on the level of the sheet it is drawn on when its own level has no floor there",
-    "A project aligned before is checked again in the background when opened (Undo takes changes back)"
+    "Auto Align is two to four times faster on the first read of a book",
+    "Eagleview understands a project better from its preferences and sheet titles: level order, sheets that are not floor plans and levels at the same height are worked out by themselves (Undo takes changes back)",
+    "Every project now carries a short written brief of what it is, saved inside the project file"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.63/Eagleview-Setup-6.63.exe",
-  "sha256": "191d782ee373de08867667b9feb0872596c7773757714c944da9f4ec88555cef",
-  "sizeBytes": 156531708,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.64/Eagleview-Setup-6.64.exe",
+  "sha256": "bf4b2fde9b79db700c02df25fe6515f5dab54d9e2c99a2ae0527c8000f46cfc9",
+  "sizeBytes": 156619883,
   "mandatory": false
 }
