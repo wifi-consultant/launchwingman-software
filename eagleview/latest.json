@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.60",
+  "version": "6.61",
   "major": 6,
-  "minor": 60,
-  "counter": 660,
+  "minor": 61,
+  "counter": 661,
   "date": "29 November 2026",
   "notes": [
-    "Auto Align places sheets at their printed scale; projects aligned before are re-aligned once, more accurately",
-    "Fixed: sheets of other levels were never placed in the installed app (they are now, a few minutes after a project opens)",
-    "Sheets of other levels drawn on the same base line up with each other exactly"
+    "Auto Align now also reads the lines of each sheet: a sheet its labels could not place is fitted to the key plan by its own line work, and placed only when one place clearly wins",
+    "Every place the labels gave is checked against the lines: small differences are fine-tuned, a place the lines contradict is corrected",
+    "More sheets stitched on books with loose or overlapping tiles; projects aligned before are read again in the background when opened (one Undo takes it back)",
+    "The first read of a large book takes longer in the background; the result is saved with the project"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.60/Eagleview-Setup-6.60.exe",
-  "sha256": "70e887e7787a50afcd10f16b433891c77a2bf8e6cb7f18c38870dac6fdb21c57",
-  "sizeBytes": 156447033,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.61/Eagleview-Setup-6.61.exe",
+  "sha256": "bcf2af663d782c7a2d0e702e385a8c9c33b2a0f601f146cce547c582ddebd269",
+  "sizeBytes": 156419651,
   "mandatory": false
 }
