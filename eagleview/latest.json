@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.64",
+  "version": "6.65",
   "major": 6,
-  "minor": 64,
-  "counter": 664,
+  "minor": 65,
+  "counter": 665,
   "date": "29 November 2026",
   "notes": [
-    "Auto Align is two to four times faster on the first read of a book",
-    "Eagleview understands a project better from its preferences and sheet titles: level order, sheets that are not floor plans and levels at the same height are worked out by themselves (Undo takes changes back)",
-    "Every project now carries a short written brief of what it is, saved inside the project file"
+    "3D view: stadium seating is drawn as rows of seats with open aisles instead of coarse blocks",
+    "3D view: the drawing under the RF heat map stays sharp",
+    "Stands with tighter rows are recognised and rise away from the field",
+    "Fixed: after moving the 3D view sideways, the floors' picture could stand apart from its outlines and labels"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.64/Eagleview-Setup-6.64.exe",
-  "sha256": "bf4b2fde9b79db700c02df25fe6515f5dab54d9e2c99a2ae0527c8000f46cfc9",
-  "sizeBytes": 156619883,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.65/Eagleview-Setup-6.65.exe",
+  "sha256": "376283f8d9a9644c8c03dd406896c480dea62eb37ad62c59e8a71c94e073e205",
+  "sizeBytes": 156609615,
   "mandatory": false
 }
