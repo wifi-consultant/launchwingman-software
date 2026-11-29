@@ -1,21 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.62",
+  "version": "6.63",
   "major": 6,
-  "minor": 62,
-  "counter": 662,
+  "minor": 63,
+  "counter": 663,
   "date": "29 November 2026",
   "notes": [
-    "New Environment field in Project preferences and New Project: Stadium, Office, Warehouse, Outdoor and more, or Other with your own words",
-    "Project preferences and New Project re-organised: OK and Cancel are always in view, naming prefixes in two columns",
-    "The satellite picture is removed from these two screens; the street map stays",
-    "3D view: cables now show their shadow on floors without walls, and the view moves more smoothly on projects with many objects",
-    "Cables can now run at the ceiling, on the floor, under the floor or at a height you type; lengths and the 3D view follow",
-    "3D view: every object is now drawn as a small 3D model of what it is (rack, access point, camera, TV, switch and more), in its own colour"
+    "Auto Align now proves every placed sheet against its neighbours at full size and evens out small differences; a sheet its neighbours agree is misplaced is moved, a doubtful one is left",
+    "Levels are read from the drawings: in a building lettered A to F, Level G is the letter after F (not Ground), and the level order follows the drawing numbers",
+    "3D view: an object is never drawn in the air; it stands on the level of the sheet it is drawn on when its own level has no floor there",
+    "A project aligned before is checked again in the background when opened (Undo takes changes back)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.62/Eagleview-Setup-6.62.exe",
-  "sha256": "a44d4a60a7367e114a4ac816369e3e6500bf51fc8937c3ce6b6c2211296ffb27",
-  "sizeBytes": 156521433,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.63/Eagleview-Setup-6.63.exe",
+  "sha256": "191d782ee373de08867667b9feb0872596c7773757714c944da9f4ec88555cef",
+  "sizeBytes": 156531708,
   "mandatory": false
 }
