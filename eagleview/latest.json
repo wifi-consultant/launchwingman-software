@@ -1,21 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.74",
+  "version": "6.75",
   "major": 6,
-  "minor": 74,
-  "counter": 674,
+  "minor": 75,
+  "counter": 675,
   "date": "30 November 2026",
   "notes": [
-    "RF: the signal passes between floors at the stairs of every sheet, not only the sheets viewed last",
-    "RF: 6 GHz follows the project's country: where the band is closed or the channel does not exist the radio is not shown, and power is held at the country's limit",
-    "RF: 2.4 and 5 GHz follow the country's power limits and channels too",
-    "Project country: more countries to choose from, each with its own rules",
-    "Openings a plan names and outlines (OPEN TO BELOW) let the signal through between floors",
-    "3D view: the floors button now sits beside the gesture bar"
+    "RF picture: drawn inside the coverage area only, never over an exclusion area",
+    "RF picture: a colour scale from -85 to -30 dBm with contour lines every 5 dB, and grey where the signal is below -85 dBm",
+    "RF: walls are no longer skipped along a signal path, which removes the streaks and speckle",
+    "Access Points: the default height is now 2.4 m (7.87 ft)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.74/Eagleview-Setup-6.74.exe",
-  "sha256": "cd7001e746808371d1d0d6fd5ecbd60e8c6ab36995130c381f1a3997b82f45b1",
-  "sizeBytes": 156738753,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.75/Eagleview-Setup-6.75.exe",
+  "sha256": "3abcc63c78fa579e22324c8620b6444de0964c8e7bfb50e6432cbad603908b34",
+  "sizeBytes": 156709485,
   "mandatory": false
 }
