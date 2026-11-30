@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.70",
+  "version": "6.71",
   "major": 6,
-  "minor": 70,
-  "counter": 670,
+  "minor": 71,
+  "counter": 671,
   "date": "30 November 2026",
   "notes": [
-    "Automatic areas no longer step around the label printed inside them"
+    "3D view: Access Points, racks and other objects placed inside a tent or cabin are no longer hidden by it"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.70/Eagleview-Setup-6.70.exe",
-  "sha256": "e693a69ea65631c3d248c5e4cdf3b7c2d6198472a8abdc3a0bd6820905722800",
-  "sizeBytes": 156663748,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.71/Eagleview-Setup-6.71.exe",
+  "sha256": "38908472d81414055476694978db05490de342c5da050fbb857c7bfaf2cbc514",
+  "sizeBytes": 156658067,
   "mandatory": false
 }
