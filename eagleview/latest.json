@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.65",
+  "version": "6.66",
   "major": 6,
-  "minor": 65,
-  "counter": 665,
-  "date": "29 November 2026",
+  "minor": 66,
+  "counter": 666,
+  "date": "30 November 2026",
   "notes": [
-    "3D view: stadium seating is drawn as rows of seats with open aisles instead of coarse blocks",
-    "3D view: the drawing under the RF heat map stays sharp",
-    "Stands with tighter rows are recognised and rise away from the field",
-    "Fixed: after moving the 3D view sideways, the floors' picture could stand apart from its outlines and labels"
+    "3D view: new Show Structure Objects button; level names, stair and lift labels and storey measurements are hidden until you switch it on",
+    "3D view: new floors button at the bottom right brings the floors to their true spacing or spreads them apart",
+    "3D view: object models are now always large enough to see, at any zoom"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.65/Eagleview-Setup-6.65.exe",
-  "sha256": "376283f8d9a9644c8c03dd406896c480dea62eb37ad62c59e8a71c94e073e205",
-  "sizeBytes": 156609615,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.66/Eagleview-Setup-6.66.exe",
+  "sha256": "07b4574ed488fba80a514e01a6461158b10c78431a85b54129d509f65c822705",
+  "sizeBytes": 156619762,
   "mandatory": false
 }
