@@ -1,19 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.68",
+  "version": "6.69",
   "major": 6,
-  "minor": 68,
-  "counter": 668,
+  "minor": 69,
+  "counter": 669,
   "date": "30 November 2026",
   "notes": [
-    "3D view: masts, tent roofs and other tall objects with no floor above them keep their full height",
-    "3D view: the match lines between sheets no longer stand as rows of pillars",
-    "3D view: the floors button now matches the icons of the bottom bar",
-    "Sheets are read again once for the 3D view after this update"
+    "3D view: opens showing the RF of the Access Points that have RF turned on",
+    "3D view: the RF button now steps through Visualize RF (all Access Points), Default RF (the project's own) and RF Off"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.68/Eagleview-Setup-6.68.exe",
-  "sha256": "dc4075c4385c5ff27c8f230d67de69ec7149278765a4d078b2f16a7bbebc6418",
-  "sizeBytes": 156631186,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.69/Eagleview-Setup-6.69.exe",
+  "sha256": "2bfd85f0511df65851a5867e1e6375b44fb3365090d58b169737ea6f7b26281d",
+  "sizeBytes": 156657171,
   "mandatory": false
 }
