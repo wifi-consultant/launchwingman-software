@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.75",
+  "version": "6.76",
   "major": 6,
-  "minor": 75,
-  "counter": 675,
+  "minor": 76,
+  "counter": 676,
   "date": "30 November 2026",
   "notes": [
-    "RF picture: drawn inside the coverage area only, never over an exclusion area",
-    "RF picture: a colour scale from -85 to -30 dBm with contour lines every 5 dB, and grey where the signal is below -85 dBm",
-    "RF: walls are no longer skipped along a signal path, which removes the streaks and speckle",
-    "Access Points: the default height is now 2.4 m (7.87 ft)"
+    "RF: a new Bands display, stepped signal bands with a line on each threshold",
+    "RF: \"Seen by\" shows the signal as a chosen client device receives it (laptop, smartphone, tablet and others)",
+    "3D view: the RF settles in smoothly when it changes, and waves travel outward from the Access Points (View > RF Waves in the 3D View switches them)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.75/Eagleview-Setup-6.75.exe",
-  "sha256": "3abcc63c78fa579e22324c8620b6444de0964c8e7bfb50e6432cbad603908b34",
-  "sizeBytes": 156709485,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.76/Eagleview-Setup-6.76.exe",
+  "sha256": "c1770224e4f2e00784a53371a4ad0cb20a80034f713fb399e00964d00eaa1907",
+  "sizeBytes": 156761842,
   "mandatory": false
 }
