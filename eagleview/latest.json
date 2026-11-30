@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.71",
+  "version": "6.72",
   "major": 6,
-  "minor": 71,
-  "counter": 671,
+  "minor": 72,
+  "counter": 672,
   "date": "30 November 2026",
   "notes": [
-    "3D view: Access Points, racks and other objects placed inside a tent or cabin are no longer hidden by it"
+    "Names: the level is now always two characters (LA, LF, LG, like L1); existing automatic names follow when a project opens",
+    "The background readers no longer leave sheets unread when the PC is short of memory"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.71/Eagleview-Setup-6.71.exe",
-  "sha256": "38908472d81414055476694978db05490de342c5da050fbb857c7bfaf2cbc514",
-  "sizeBytes": 156658067,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.72/Eagleview-Setup-6.72.exe",
+  "sha256": "4866bc5f682e46439cc7c2b2a9620deeeb4f99e15841e411f95d726606034c6d",
+  "sizeBytes": 156675336,
   "mandatory": false
 }
