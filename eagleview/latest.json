@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.66",
+  "version": "6.67",
   "major": 6,
-  "minor": 66,
-  "counter": 666,
+  "minor": 67,
+  "counter": 667,
   "date": "30 November 2026",
   "notes": [
-    "3D view: new Show Structure Objects button; level names, stair and lift labels and storey measurements are hidden until you switch it on",
-    "3D view: new floors button at the bottom right brings the floors to their true spacing or spreads them apart",
-    "3D view: object models are now always large enough to see, at any zoom"
+    "3D view: queue lane barriers now stand as rails",
+    "3D view: tents, portable toilets, containers, cabins, lighting masts and vehicles are drawn as shaped objects",
+    "Better recognition of tents, portable toilets and chairs on site plans",
+    "Sheets are read again once for the 3D view after this update"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.66/Eagleview-Setup-6.66.exe",
-  "sha256": "07b4574ed488fba80a514e01a6461158b10c78431a85b54129d509f65c822705",
-  "sizeBytes": 156619762,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.67/Eagleview-Setup-6.67.exe",
+  "sha256": "6950c8af60284f687e21210a030b0664701b7faededd4fad98216f0dca47777b",
+  "sizeBytes": 156654075,
   "mandatory": false
 }
