@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.67",
+  "version": "6.68",
   "major": 6,
-  "minor": 67,
-  "counter": 667,
+  "minor": 68,
+  "counter": 668,
   "date": "30 November 2026",
   "notes": [
-    "3D view: queue lane barriers now stand as rails",
-    "3D view: tents, portable toilets, containers, cabins, lighting masts and vehicles are drawn as shaped objects",
-    "Better recognition of tents, portable toilets and chairs on site plans",
+    "3D view: masts, tent roofs and other tall objects with no floor above them keep their full height",
+    "3D view: the match lines between sheets no longer stand as rows of pillars",
+    "3D view: the floors button now matches the icons of the bottom bar",
     "Sheets are read again once for the 3D view after this update"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.67/Eagleview-Setup-6.67.exe",
-  "sha256": "6950c8af60284f687e21210a030b0664701b7faededd4fad98216f0dca47777b",
-  "sizeBytes": 156654075,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.68/Eagleview-Setup-6.68.exe",
+  "sha256": "dc4075c4385c5ff27c8f230d67de69ec7149278765a4d078b2f16a7bbebc6418",
+  "sizeBytes": 156631186,
   "mandatory": false
 }
