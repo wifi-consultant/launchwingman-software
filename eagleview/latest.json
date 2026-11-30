@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.69",
+  "version": "6.70",
   "major": 6,
-  "minor": 69,
-  "counter": 669,
+  "minor": 70,
+  "counter": 670,
   "date": "30 November 2026",
   "notes": [
-    "3D view: opens showing the RF of the Access Points that have RF turned on",
-    "3D view: the RF button now steps through Visualize RF (all Access Points), Default RF (the project's own) and RF Off"
+    "Automatic areas no longer step around the label printed inside them"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.69/Eagleview-Setup-6.69.exe",
-  "sha256": "2bfd85f0511df65851a5867e1e6375b44fb3365090d58b169737ea6f7b26281d",
-  "sizeBytes": 156657171,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.70/Eagleview-Setup-6.70.exe",
+  "sha256": "e693a69ea65631c3d248c5e4cdf3b7c2d6198472a8abdc3a0bd6820905722800",
+  "sizeBytes": 156663748,
   "mandatory": false
 }
