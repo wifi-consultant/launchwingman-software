@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.76",
+  "version": "6.77",
   "major": 6,
-  "minor": 76,
-  "counter": 676,
+  "minor": 77,
+  "counter": 677,
   "date": "30 November 2026",
   "notes": [
-    "RF: a new Bands display, stepped signal bands with a line on each threshold",
-    "RF: \"Seen by\" shows the signal as a chosen client device receives it (laptop, smartphone, tablet and others)",
-    "3D view: the RF settles in smoothly when it changes, and waves travel outward from the Access Points (View > RF Waves in the 3D View switches them)"
+    "Auto Align: a set of plans with no key plan is now stitched on its own, by the lines the sheets share (enlarged sheets on their overall sheet, each level on the level beside it), so every level reaches the 3D stack",
+    "Auto Align: sheets whose scale disagrees with the other sheets of the building are named on the status line",
+    "3D view: the status line names the levels that are not in the stack and why"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.76/Eagleview-Setup-6.76.exe",
-  "sha256": "c1770224e4f2e00784a53371a4ad0cb20a80034f713fb399e00964d00eaa1907",
-  "sizeBytes": 156761842,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.77/Eagleview-Setup-6.77.exe",
+  "sha256": "91d859295ccaaacab4cecc386c81dacdd89c433ac1bbf133ed0bc82f401968fd",
+  "sizeBytes": 156768727,
   "mandatory": false
 }
