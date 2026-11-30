@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.73",
+  "version": "6.74",
   "major": 6,
-  "minor": 73,
-  "counter": 673,
+  "minor": 74,
+  "counter": 674,
   "date": "30 November 2026",
   "notes": [
-    "RF: one Band choice (2.4, 5, 6 or All) for the sheet and the 3D view; All shows the strongest band, or with Pass / Fail the highest band that meets the requirement",
-    "RF: the walls of every sheet now count, not only the sheets viewed last",
-    "RF: hexagons are drawn for the chosen band",
-    "PDF: the RF pictures follow the export's RF layer, and the 3D picture includes its RF"
+    "RF: the signal passes between floors at the stairs of every sheet, not only the sheets viewed last",
+    "RF: 6 GHz follows the project's country: where the band is closed or the channel does not exist the radio is not shown, and power is held at the country's limit",
+    "RF: 2.4 and 5 GHz follow the country's power limits and channels too",
+    "Project country: more countries to choose from, each with its own rules",
+    "Openings a plan names and outlines (OPEN TO BELOW) let the signal through between floors",
+    "3D view: the floors button now sits beside the gesture bar"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.73/Eagleview-Setup-6.73.exe",
-  "sha256": "a51965919f03fb8f55fa4ffababe40d602df319cb684db1db94b886f6b848f42",
-  "sizeBytes": 156689370,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.74/Eagleview-Setup-6.74.exe",
+  "sha256": "cd7001e746808371d1d0d6fd5ecbd60e8c6ab36995130c381f1a3997b82f45b1",
+  "sizeBytes": 156738753,
   "mandatory": false
 }
