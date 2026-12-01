@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.80",
+  "version": "6.81",
   "major": 6,
-  "minor": 80,
-  "counter": 680,
+  "minor": 81,
+  "counter": 681,
   "date": "1 December 2026",
   "notes": [
-    "Detection: lifts drawn as a car with its counterweight inside the shaft are recognised (before: only boxes crossed by their diagonals)",
-    "3D view: a lift found on two levels has its shaft drawn through the levels between them",
-    "3D view: a level's overall sheet is no longer left out when its enlarged sheets are half its scale (a level could show at half size)",
-    "3D view: where an enlarged sheet draws a part of the floor, the overall sheet no longer draws it a second time (stairs and lifts are counted once)",
-    "Detection: tables with chairs all round, clusters of desks and benches at the facade are found",
-    "Auto Align: no longer stops without a result when sheets were linked while it was working; its message says how many sheets are in the building frame"
+    "Detection: fills printed through a clip shape are read as their true shape (MPC: false walls outside the building, the grey block off Level 4 in 3D, gone)",
+    "Detection: where walls are drawn as their two faces, desks and chairs inside the building are no longer read as walls",
+    "Detection: doors drawn as loose line pieces are found (MPC and ALA showed no doors before)",
+    "Detection: rooms drawn as a coloured fill outlined by a line, with a door, get their walls (ALA cabins)",
+    "3D view: a legend panel printed on a sheet is no longer drawn as a walled box"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.80/Eagleview-Setup-6.80.exe",
-  "sha256": "07a1407cb1ecc2dd3094b06112cf55d01b29934652bc943a19feac71e79fd185",
-  "sizeBytes": 156793137,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.81/Eagleview-Setup-6.81.exe",
+  "sha256": "a5fb92ea3f46989c8fa2c376b798f850e41e39718091b98a40777de6c2dc9024",
+  "sizeBytes": 156786213,
   "mandatory": false
 }
