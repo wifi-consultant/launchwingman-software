@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.78",
+  "version": "6.79",
   "major": 6,
-  "minor": 78,
-  "counter": 678,
+  "minor": 79,
+  "counter": 679,
   "date": "1 December 2026",
   "notes": [
-    "PDF: the 3D picture of each floor shows only that floor's objects and cables (objects of other levels no longer float above it)",
-    "Detection: open work areas with rows of desks are no longer taken as tents and blocked",
-    "Detection: desks and chairs in open work areas are found (double benches, and benches joined by lines running through the room)"
+    "3D view: when no RF shows, the view itself says why (for example no radio on the chosen band, with the bands the radios are on)",
+    "3D view: on large sites the RF now appears while the walls are still being read and refines as they come in, with a line saying so"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.78/Eagleview-Setup-6.78.exe",
-  "sha256": "1b0e6ff3d25a86d93039bb41a6478ab5e306939d8882ed5a6b544ed9b5f7f19a",
-  "sizeBytes": 156789102,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.79/Eagleview-Setup-6.79.exe",
+  "sha256": "9609acf2104b52a999381bac7045c91d2ba93831b42f9c1828cc03d9e07d79db",
+  "sizeBytes": 156757852,
   "mandatory": false
 }
