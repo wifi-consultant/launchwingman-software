@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.77",
+  "version": "6.78",
   "major": 6,
-  "minor": 77,
-  "counter": 677,
-  "date": "30 November 2026",
+  "minor": 78,
+  "counter": 678,
+  "date": "1 December 2026",
   "notes": [
-    "Auto Align: a set of plans with no key plan is now stitched on its own, by the lines the sheets share (enlarged sheets on their overall sheet, each level on the level beside it), so every level reaches the 3D stack",
-    "Auto Align: sheets whose scale disagrees with the other sheets of the building are named on the status line",
-    "3D view: the status line names the levels that are not in the stack and why"
+    "PDF: the 3D picture of each floor shows only that floor's objects and cables (objects of other levels no longer float above it)",
+    "Detection: open work areas with rows of desks are no longer taken as tents and blocked",
+    "Detection: desks and chairs in open work areas are found (double benches, and benches joined by lines running through the room)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.77/Eagleview-Setup-6.77.exe",
-  "sha256": "91d859295ccaaacab4cecc386c81dacdd89c433ac1bbf133ed0bc82f401968fd",
-  "sizeBytes": 156768727,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.78/Eagleview-Setup-6.78.exe",
+  "sha256": "1b0e6ff3d25a86d93039bb41a6478ab5e306939d8882ed5a6b544ed9b5f7f19a",
+  "sizeBytes": 156789102,
   "mandatory": false
 }
