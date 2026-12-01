@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.81",
+  "version": "6.82",
   "major": 6,
-  "minor": 81,
-  "counter": 681,
+  "minor": 82,
+  "counter": 682,
   "date": "1 December 2026",
   "notes": [
-    "Detection: fills printed through a clip shape are read as their true shape (MPC: false walls outside the building, the grey block off Level 4 in 3D, gone)",
-    "Detection: where walls are drawn as their two faces, desks and chairs inside the building are no longer read as walls",
-    "Detection: doors drawn as loose line pieces are found (MPC and ALA showed no doors before)",
-    "Detection: rooms drawn as a coloured fill outlined by a line, with a door, get their walls (ALA cabins)",
-    "3D view: a legend panel printed on a sheet is no longer drawn as a walled box"
+    "Scale: each sheet's scale is now proved from the title block, the scale bar, the printed room areas and the door widths of the project's country; a wrong scale is corrected in one step that Undo takes back, with the reason on the status line",
+    "3D view: stairwells and lift shafts run between every level they serve, also where a level draws the shaft empty",
+    "3D view: floors cut to the building with openings at stairs and lifts, the floor you work on solid and the others faded, outlined walls in calmer material colours",
+    "Rosters: the Model field of the Access Point, Switch, Router, Firewall, Controller, UPS and MiFi screens lists the roster's models, and choosing one fills in the rest of the screen"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.81/Eagleview-Setup-6.81.exe",
-  "sha256": "a5fb92ea3f46989c8fa2c376b798f850e41e39718091b98a40777de6c2dc9024",
-  "sizeBytes": 156786213,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.82/Eagleview-Setup-6.82.exe",
+  "sha256": "0a23af3b9f70a7a35b0cf2dfe7e1b36ae373895533a95898ea8dfd43cdf45db6",
+  "sizeBytes": 156872492,
   "mandatory": false
 }
