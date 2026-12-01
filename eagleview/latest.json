@@ -1,17 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.79",
+  "version": "6.80",
   "major": 6,
-  "minor": 79,
-  "counter": 679,
+  "minor": 80,
+  "counter": 680,
   "date": "1 December 2026",
   "notes": [
-    "3D view: when no RF shows, the view itself says why (for example no radio on the chosen band, with the bands the radios are on)",
-    "3D view: on large sites the RF now appears while the walls are still being read and refines as they come in, with a line saying so"
+    "Detection: lifts drawn as a car with its counterweight inside the shaft are recognised (before: only boxes crossed by their diagonals)",
+    "3D view: a lift found on two levels has its shaft drawn through the levels between them",
+    "3D view: a level's overall sheet is no longer left out when its enlarged sheets are half its scale (a level could show at half size)",
+    "3D view: where an enlarged sheet draws a part of the floor, the overall sheet no longer draws it a second time (stairs and lifts are counted once)",
+    "Detection: tables with chairs all round, clusters of desks and benches at the facade are found",
+    "Auto Align: no longer stops without a result when sheets were linked while it was working; its message says how many sheets are in the building frame"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.79/Eagleview-Setup-6.79.exe",
-  "sha256": "9609acf2104b52a999381bac7045c91d2ba93831b42f9c1828cc03d9e07d79db",
-  "sizeBytes": 156757852,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.80/Eagleview-Setup-6.80.exe",
+  "sha256": "07a1407cb1ecc2dd3094b06112cf55d01b29934652bc943a19feac71e79fd185",
+  "sizeBytes": 156793137,
   "mandatory": false
 }
