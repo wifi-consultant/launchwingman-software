@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.87",
+  "version": "6.88",
   "major": 6,
-  "minor": 87,
-  "counter": 687,
+  "minor": 88,
+  "counter": 688,
   "date": "2 December 2026",
   "notes": [
-    "Auto Align: every placed sheet is now checked against its neighbours at full size, including the sheets placed by matching drawings, and fine-tuned to within about a centimetre",
-    "3D view: the overall level plans line up with each level's detailed sheets and with the levels below them"
+    "New Project: the Rack, Switch, Router, Firewall, Controller, Access Point, UPS and MiFi Rosters can be filled in while the project is being created"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.87/Eagleview-Setup-6.87.exe",
-  "sha256": "176258bbc1d11519d36ac649c35271e8e64850dd43fb3d8f08a70b0e0b799517",
-  "sizeBytes": 157104758,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.88/Eagleview-Setup-6.88.exe",
+  "sha256": "32413d0ae5edcf0a3e4e9f39f6320255ff83db6733554ab9e1a42bd60d413eb6",
+  "sizeBytes": 157102480,
   "mandatory": false
 }
