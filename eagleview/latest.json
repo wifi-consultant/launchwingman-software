@@ -1,20 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.85",
+  "version": "6.86",
   "major": 6,
-  "minor": 85,
-  "counter": 685,
+  "minor": 86,
+  "counter": 686,
   "date": "2 December 2026",
   "notes": [
-    "Automatic areas: a room cut by the edge of the sheet's drawing gets an area for the part shown on that sheet, with the printed size kept",
-    "Automatic areas: a room drawn as several pieces of one colour is joined into one area when together they match the printed size",
-    "Automatic areas: a room tag's leader line is followed through its bend, and an object placed right at a room's tag gets the room the tag points to (Exposition Park: Press Mixed Zone, SPP Work Room)",
-    "Access Point Roster: the PoE Class dropdown is wide enough to read every class",
-    "Access Point: Desktop is a new Mounting option on the roster and the Access Point screen"
+    "Auto Align: sheets are placed by their printed section (Level 02 NW, Level 5N and the like), the key plan's tiles and the north arrow; a placement that contradicts the printed section is refused",
+    "3D view: overall level plans are placed at their own scale, so each level shows its whole outline (Exposition Park: all 40 sheets placed)",
+    "Placing an object near a rack now asks whether to connect it by cable: Ethernet, Fiber or Skip for now; the cable is routed automatically"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.85/Eagleview-Setup-6.85.exe",
-  "sha256": "033749494133679b48028899b3b4ff7f67b043dbd60544fc38c3cdcb2d982ea2",
-  "sizeBytes": 157087219,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.86/Eagleview-Setup-6.86.exe",
+  "sha256": "0c9f583519ef3f89982c3ba98524abb432329af0def6b93132b1262cd7a18dcc",
+  "sizeBytes": 157127122,
   "mandatory": false
 }
