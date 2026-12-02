@@ -1,18 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.84",
+  "version": "6.85",
   "major": 6,
-  "minor": 84,
-  "counter": 684,
+  "minor": 85,
+  "counter": 685,
   "date": "2 December 2026",
   "notes": [
-    "Automatic areas: each room is checked against the area printed in it, at the sheet's scale; the room's own fill, outline or walls are used, whichever matches the printed size",
-    "Automatic areas: a room whose printed size contradicts everything drawn gets no area, and the status line says why, instead of a wrong-sized area",
-    "Automatic areas: the room tag's name and code name the area, following the tag's leader line to its room"
+    "Automatic areas: a room cut by the edge of the sheet's drawing gets an area for the part shown on that sheet, with the printed size kept",
+    "Automatic areas: a room drawn as several pieces of one colour is joined into one area when together they match the printed size",
+    "Automatic areas: a room tag's leader line is followed through its bend, and an object placed right at a room's tag gets the room the tag points to (Exposition Park: Press Mixed Zone, SPP Work Room)",
+    "Access Point Roster: the PoE Class dropdown is wide enough to read every class",
+    "Access Point: Desktop is a new Mounting option on the roster and the Access Point screen"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.84/Eagleview-Setup-6.84.exe",
-  "sha256": "1be7800d133691c398448368de9fee9e19117d1dd85107557e34a291f6fc5b16",
-  "sizeBytes": 157122696,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.85/Eagleview-Setup-6.85.exe",
+  "sha256": "033749494133679b48028899b3b4ff7f67b043dbd60544fc38c3cdcb2d982ea2",
+  "sizeBytes": 157087219,
   "mandatory": false
 }
