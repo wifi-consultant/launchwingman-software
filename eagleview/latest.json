@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.88",
+  "version": "6.89",
   "major": 6,
-  "minor": 88,
-  "counter": 688,
+  "minor": 89,
+  "counter": 689,
   "date": "2 December 2026",
   "notes": [
-    "New Project: the Rack, Switch, Router, Firewall, Controller, Access Point, UPS and MiFi Rosters can be filled in while the project is being created"
+    "Reopening an unchanged project no longer reads its floor plans again before the 3D view: sheet stitching is kept with the 3D cache, so the 3D stack opens in seconds"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.88/Eagleview-Setup-6.88.exe",
-  "sha256": "32413d0ae5edcf0a3e4e9f39f6320255ff83db6733554ab9e1a42bd60d413eb6",
-  "sizeBytes": 157102480,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.89/Eagleview-Setup-6.89.exe",
+  "sha256": "8b96b6fd5c1a8d2f63986bc431c15cf4a3130046d8d733817b38b8c890eb0e87",
+  "sizeBytes": 157144233,
   "mandatory": false
 }
