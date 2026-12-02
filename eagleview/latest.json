@@ -1,21 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.83",
+  "version": "6.84",
   "major": 6,
-  "minor": 83,
-  "counter": 683,
+  "minor": 84,
+  "counter": 684,
   "date": "2 December 2026",
   "notes": [
-    "3D view: a building matched to the satellite stands among its neighbours from OpenStreetMap, with its undrawn storeys shown see-through",
-    "Walls: rooms on enlarged sheets are walled again, including filled rooms on the facade and doors drawn dashed",
-    "3D view: lifts continue to the top level where its shafts are drawn with the wall over the fill",
-    "Auto Cable: when a rack is placed or moved closer, untouched automatic cables move to it in one step that Undo takes back",
-    "Access Point Roster: Mounting and PoE Class are roster fields; choosing a roster model on the Access Point screen fills them too",
-    "Rosters: the Used By column is no longer shown in the roster windows (the Excel roster tabs keep it)"
+    "Automatic areas: each room is checked against the area printed in it, at the sheet's scale; the room's own fill, outline or walls are used, whichever matches the printed size",
+    "Automatic areas: a room whose printed size contradicts everything drawn gets no area, and the status line says why, instead of a wrong-sized area",
+    "Automatic areas: the room tag's name and code name the area, following the tag's leader line to its room"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.83/Eagleview-Setup-6.83.exe",
-  "sha256": "b891af678cad62a703cd8c80b4748ef70885056074b95e4babf03fa684d92eb8",
-  "sizeBytes": 156993558,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.84/Eagleview-Setup-6.84.exe",
+  "sha256": "1be7800d133691c398448368de9fee9e19117d1dd85107557e34a291f6fc5b16",
+  "sizeBytes": 157122696,
   "mandatory": false
 }
