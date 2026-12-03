@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.99",
-  "major": 6,
-  "minor": 99,
-  "counter": 699,
+  "version": "7.00",
+  "major": 7,
+  "minor": 0,
+  "counter": 700,
   "date": "3 December 2026",
   "notes": [
-    "A UPS set to Rack Mount is drawn flat like a network switch (a Tower UPS stays upright), on screen, in the PDF and in the JPEG",
-    "Rack items can be coloured Yellow"
+    "Cables in the 3D view follow the same rounded curves as on the floor plan",
+    "Racks name their free units: Empty Slot, or Empty Slots (2U) for a run of them, on screen, in the PDF, JPEG and Excel"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.99/Eagleview-Setup-6.99.exe",
-  "sha256": "84b284972740d28065e812624aa794b7b08793a122caaec0f1eb4ceb58324c40",
-  "sizeBytes": 157269837,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.00/Eagleview-Setup-7.00.exe",
+  "sha256": "5354cb8ba6a1283d7b5b969e1a8493d6e40b7dfa4deb4597a1d961aa7c69e65d",
+  "sizeBytes": 157269151,
   "mandatory": false
 }
