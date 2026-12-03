@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.00",
+  "version": "7.01",
   "major": 7,
-  "minor": 0,
-  "counter": 700,
+  "minor": 1,
+  "counter": 701,
   "date": "3 December 2026",
   "notes": [
-    "Cables in the 3D view follow the same rounded curves as on the floor plan",
-    "Racks name their free units: Empty Slot, or Empty Slots (2U) for a run of them, on screen, in the PDF, JPEG and Excel"
+    "3D view: switches, UPS and other devices mounted in a rack are shown inside their rack; hover the rack to see everything mounted in it, top unit first",
+    "3D view: every object's pin stays on its object as you turn and tilt the view"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.00/Eagleview-Setup-7.00.exe",
-  "sha256": "5354cb8ba6a1283d7b5b969e1a8493d6e40b7dfa4deb4597a1d961aa7c69e65d",
-  "sizeBytes": 157269151,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.01/Eagleview-Setup-7.01.exe",
+  "sha256": "f1ccf94bfa65c0038445632c9b6cd033b14f921d7839629e0b0be3275afdc3d5",
+  "sizeBytes": 157289379,
   "mandatory": false
 }
