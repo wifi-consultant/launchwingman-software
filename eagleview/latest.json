@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.97",
+  "version": "6.98",
   "major": 6,
-  "minor": 97,
-  "counter": 697,
+  "minor": 98,
+  "counter": 698,
   "date": "3 December 2026",
   "notes": [
-    "A project saved in its own folder now keeps its 3D in a 3d folder beside the project file: copy the folder to another computer and its 3D opens in seconds instead of minutes, looking the same",
-    "Fixed: the 3D view could stop with an error when opening some projects for the first time"
+    "The project folder keeps the wall maps used by Auto Cable and the RF in a wallmaps folder of their own, and the OpenStreetMap building outlines the project used in an osm folder, so another computer routes cables, shows the RF and the 3D surroundings at once",
+    "Fixed: the 3D view could stay blurry (quick preview frames) instead of drawing its sharp picture once everything was loaded"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.97/Eagleview-Setup-6.97.exe",
-  "sha256": "b354ac47c1041913944b35cfdd5c3fa79a93d36ab7a60cf1513e441c296a5279",
-  "sizeBytes": 157240476,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.98/Eagleview-Setup-6.98.exe",
+  "sha256": "342e2e3fea9e554911065e87b52c0ce278aa8f7b685f31cae732d919476663f0",
+  "sizeBytes": 157261243,
   "mandatory": false
 }
