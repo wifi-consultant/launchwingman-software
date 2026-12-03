@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.93",
+  "version": "6.94",
   "major": 6,
-  "minor": 93,
-  "counter": 693,
+  "minor": 94,
+  "counter": 694,
   "date": "3 December 2026",
   "notes": [
-    "Each project now has its own folder, with its roster files (Access Point, Switch, Rack and the other rosters) saved beside the project",
-    "Import Roster in every roster window: use a roster from another project or roster file, adding the new entries or replacing the roster",
-    "Opening a project saved as a single file offers, once, to keep it in its own folder (the file you opened is left as it is)"
+    "Rack Layouts: build a rack's arrangement once (units, switches, routers, UPS, patch panels at their units) and apply it to any rack; its devices are created, configured and mounted",
+    "Save as Layout turns a rack as it is into a layout, devices with their configuration and power wiring",
+    "Each layout is saved as <name>_layout.json in the project folder and can be imported into other projects; the Rack Roster shows each rack's layout"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.93/Eagleview-Setup-6.93.exe",
-  "sha256": "0201f3bad440d3d4383a586ec7306e43f536fa52463aef5133a5ecc1d9d5a723",
-  "sizeBytes": 157157768,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.94/Eagleview-Setup-6.94.exe",
+  "sha256": "2b3be514007487959fe8550931e72347d691deffba266e735ef3e0a003cbc8c6",
+  "sizeBytes": 157222187,
   "mandatory": false
 }
