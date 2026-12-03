@@ -1,16 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.89",
+  "version": "6.90",
   "major": 6,
-  "minor": 89,
-  "counter": 689,
-  "date": "2 December 2026",
+  "minor": 90,
+  "counter": 690,
+  "date": "3 December 2026",
   "notes": [
-    "Reopening an unchanged project no longer reads its floor plans again before the 3D view: sheet stitching is kept with the 3D cache, so the 3D stack opens in seconds"
+    "Find shows rooms: type a room's name or code (for example Toilets-Women, PEM.003.002-003-MPC or Office 38) and every matching room is outlined on its sheet",
+    "Room names printed outside the room with an arrow are followed to the room they point to, through any bends",
+    "Rooms whose colour fill runs under the walls are now matched to their printed area"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.89/Eagleview-Setup-6.89.exe",
-  "sha256": "8b96b6fd5c1a8d2f63986bc431c15cf4a3130046d8d733817b38b8c890eb0e87",
-  "sizeBytes": 157144233,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.90/Eagleview-Setup-6.90.exe",
+  "sha256": "332df6a09551c75dc7fce8f1e0b805fac2f3a021604de695226ee89ad363ee9d",
+  "sizeBytes": 157114019,
   "mandatory": false
 }
