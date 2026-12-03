@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.95",
+  "version": "6.96",
   "major": 6,
-  "minor": 95,
-  "counter": 695,
+  "minor": 96,
+  "counter": 696,
   "date": "3 December 2026",
   "notes": [
-    "Exports go to the project's own folder: PDF, Excel, Ekahau and Share 3D open their save window there, and JPEG pictures are saved there (Downloads for a project not saved in its own folder)"
+    "A rack you place and name from the Rack Roster takes the Layout set for it there: its switches, routers and UPS are created and mounted"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.95/Eagleview-Setup-6.95.exe",
-  "sha256": "191593c91702e1850d1630a6ba4057ac6e2643c05d7029986dc88449db7c89e6",
-  "sizeBytes": 157221527,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.96/Eagleview-Setup-6.96.exe",
+  "sha256": "f26441462a7c0cf3f748604ce75b2b30d9d2d4fa141c5f78abd5c3827a9a0545",
+  "sizeBytes": 157248043,
   "mandatory": false
 }
