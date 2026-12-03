@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.96",
+  "version": "6.97",
   "major": 6,
-  "minor": 96,
-  "counter": 696,
+  "minor": 97,
+  "counter": 697,
   "date": "3 December 2026",
   "notes": [
-    "A rack you place and name from the Rack Roster takes the Layout set for it there: its switches, routers and UPS are created and mounted"
+    "A project saved in its own folder now keeps its 3D in a 3d folder beside the project file: copy the folder to another computer and its 3D opens in seconds instead of minutes, looking the same",
+    "Fixed: the 3D view could stop with an error when opening some projects for the first time"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.96/Eagleview-Setup-6.96.exe",
-  "sha256": "f26441462a7c0cf3f748604ce75b2b30d9d2d4fa141c5f78abd5c3827a9a0545",
-  "sizeBytes": 157248043,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.97/Eagleview-Setup-6.97.exe",
+  "sha256": "b354ac47c1041913944b35cfdd5c3fa79a93d36ab7a60cf1513e441c296a5279",
+  "sizeBytes": 157240476,
   "mandatory": false
 }
