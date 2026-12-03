@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.92",
+  "version": "6.93",
   "major": 6,
-  "minor": 92,
-  "counter": 692,
+  "minor": 93,
+  "counter": 693,
   "date": "3 December 2026",
   "notes": [
-    "3D view: thin interior walls (partitions drawn as single thin lines) now stand up when you zoom in; the 3D walls of every project are read once again",
-    "Walls drawn as solid dark strips (thin partitions on many venue books) are now read as walls in the wall map and the 3D view, with their doors left open"
+    "Each project now has its own folder, with its roster files (Access Point, Switch, Rack and the other rosters) saved beside the project",
+    "Import Roster in every roster window: use a roster from another project or roster file, adding the new entries or replacing the roster",
+    "Opening a project saved as a single file offers, once, to keep it in its own folder (the file you opened is left as it is)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.92/Eagleview-Setup-6.92.exe",
-  "sha256": "e301cb70e6d5e8ff3710482a381592c29a7aa91b5fd0bbe8ca5db2d2cc9d2ae4",
-  "sizeBytes": 157202513,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.93/Eagleview-Setup-6.93.exe",
+  "sha256": "0201f3bad440d3d4383a586ec7306e43f536fa52463aef5133a5ecc1d9d5a723",
+  "sizeBytes": 157157768,
   "mandatory": false
 }
