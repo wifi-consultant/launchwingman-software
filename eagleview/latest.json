@@ -1,18 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.94",
+  "version": "6.95",
   "major": 6,
-  "minor": 94,
-  "counter": 694,
+  "minor": 95,
+  "counter": 695,
   "date": "3 December 2026",
   "notes": [
-    "Rack Layouts: build a rack's arrangement once (units, switches, routers, UPS, patch panels at their units) and apply it to any rack; its devices are created, configured and mounted",
-    "Save as Layout turns a rack as it is into a layout, devices with their configuration and power wiring",
-    "Each layout is saved as <name>_layout.json in the project folder and can be imported into other projects; the Rack Roster shows each rack's layout"
+    "Exports go to the project's own folder: PDF, Excel, Ekahau and Share 3D open their save window there, and JPEG pictures are saved there (Downloads for a project not saved in its own folder)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.94/Eagleview-Setup-6.94.exe",
-  "sha256": "2b3be514007487959fe8550931e72347d691deffba266e735ef3e0a003cbc8c6",
-  "sizeBytes": 157222187,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.95/Eagleview-Setup-6.95.exe",
+  "sha256": "191593c91702e1850d1630a6ba4057ac6e2643c05d7029986dc88449db7c89e6",
+  "sizeBytes": 157221527,
   "mandatory": false
 }
