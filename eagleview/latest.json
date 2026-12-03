@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.01",
+  "version": "7.02",
   "major": 7,
-  "minor": 1,
-  "counter": 701,
+  "minor": 2,
+  "counter": 702,
   "date": "3 December 2026",
   "notes": [
-    "3D view: switches, UPS and other devices mounted in a rack are shown inside their rack; hover the rack to see everything mounted in it, top unit first",
-    "3D view: every object's pin stays on its object as you turn and tilt the view"
+    "Attach images and PDF documents to a PIN (up to 200 MB each) and view them from the PIN's window; they are kept in the project's folder"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.01/Eagleview-Setup-7.01.exe",
-  "sha256": "f1ccf94bfa65c0038445632c9b6cd033b14f921d7839629e0b0be3275afdc3d5",
-  "sizeBytes": 157289379,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.02/Eagleview-Setup-7.02.exe",
+  "sha256": "9f019b9102698d97bc90378013a06f63e688f5a77db77d184cb21664403458bf",
+  "sizeBytes": 157261835,
   "mandatory": false
 }
