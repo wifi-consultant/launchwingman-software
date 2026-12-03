@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.90",
+  "version": "6.92",
   "major": 6,
-  "minor": 90,
-  "counter": 690,
+  "minor": 92,
+  "counter": 692,
   "date": "3 December 2026",
   "notes": [
-    "Find shows rooms: type a room's name or code (for example Toilets-Women, PEM.003.002-003-MPC or Office 38) and every matching room is outlined on its sheet",
-    "Room names printed outside the room with an arrow are followed to the room they point to, through any bends",
-    "Rooms whose colour fill runs under the walls are now matched to their printed area"
+    "3D view: thin interior walls (partitions drawn as single thin lines) now stand up when you zoom in; the 3D walls of every project are read once again",
+    "Walls drawn as solid dark strips (thin partitions on many venue books) are now read as walls in the wall map and the 3D view, with their doors left open"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.90/Eagleview-Setup-6.90.exe",
-  "sha256": "332df6a09551c75dc7fce8f1e0b805fac2f3a021604de695226ee89ad363ee9d",
-  "sizeBytes": 157114019,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.92/Eagleview-Setup-6.92.exe",
+  "sha256": "e301cb70e6d5e8ff3710482a381592c29a7aa91b5fd0bbe8ca5db2d2cc9d2ae4",
+  "sizeBytes": 157202513,
   "mandatory": false
 }
