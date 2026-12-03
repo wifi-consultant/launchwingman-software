@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "6.98",
+  "version": "6.99",
   "major": 6,
-  "minor": 98,
-  "counter": 698,
+  "minor": 99,
+  "counter": 699,
   "date": "3 December 2026",
   "notes": [
-    "The project folder keeps the wall maps used by Auto Cable and the RF in a wallmaps folder of their own, and the OpenStreetMap building outlines the project used in an osm folder, so another computer routes cables, shows the RF and the 3D surroundings at once",
-    "Fixed: the 3D view could stay blurry (quick preview frames) instead of drawing its sharp picture once everything was loaded"
+    "A UPS set to Rack Mount is drawn flat like a network switch (a Tower UPS stays upright), on screen, in the PDF and in the JPEG",
+    "Rack items can be coloured Yellow"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.98/Eagleview-Setup-6.98.exe",
-  "sha256": "342e2e3fea9e554911065e87b52c0ce278aa8f7b685f31cae732d919476663f0",
-  "sizeBytes": 157261243,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v6.99/Eagleview-Setup-6.99.exe",
+  "sha256": "84b284972740d28065e812624aa794b7b08793a122caaec0f1eb4ceb58324c40",
+  "sizeBytes": 157269837,
   "mandatory": false
 }
