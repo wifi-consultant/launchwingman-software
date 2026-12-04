@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.07",
+  "version": "7.08",
   "major": 7,
-  "minor": 7,
-  "counter": 707,
+  "minor": 8,
+  "counter": 708,
   "date": "4 December 2026",
   "notes": [
-    "Correct a room's name or number from its card in the Areas panel; the correction is kept in the project",
-    "An area drawn on a room no longer shows as a second card in the Areas panel",
-    "Scanned plans: room names and numbers read more accurately and faster (numbers in boxes, names with their number, mixed-case names)"
+    "Areas panel: the link on each room card now reads Rename Area",
+    "Room tags on drawings exported from Revit are read as the drawing groups them (no more merged or swapped tags)",
+    "Scanned venue plans: misread room codes repaired against the plans' own code format"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.07/Eagleview-Setup-7.07.exe",
-  "sha256": "f7c9ca2d30035536bf94febd1e21ec4318b08b78aa4770a3bdf7ab629cb8a799",
-  "sizeBytes": 157377848,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.08/Eagleview-Setup-7.08.exe",
+  "sha256": "7f6d2cf34ce1a84628b36d49eca4119d5b773cdcd2f8b95f48f52c429bc13a19",
+  "sizeBytes": 157450648,
   "mandatory": false
 }
