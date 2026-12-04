@@ -1,16 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.03",
+  "version": "7.06",
   "major": 7,
-  "minor": 3,
-  "counter": 703,
-  "date": "3 December 2026",
+  "minor": 6,
+  "counter": 706,
+  "date": "4 December 2026",
   "notes": [
-    "Excel AP Placement tab: new columns Connected to Switch and Via Switchport (the switch and port each Access Point is cabled to)"
+    "Devices mounted in a rack are shown in a neat stack under the rack (up to 4, then +N) on the plan, the PDF and the JPEG",
+    "Notes: Drop a Note, or Add Notes to Project (date and time in GMT, edit and delete, a PDF layer and an Excel tab)",
+    "Areas: every room of the project in the right panel, found by name, kind (for example toilets) or code, each with its picture",
+    "Room names and numbers on scanned (picture) plans are read far more accurately",
+    "Where a scanned plan hides part of a room's name or number, the Areas card says so instead of guessing"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.03/Eagleview-Setup-7.03.exe",
-  "sha256": "7db6fc7d05104ba5c792e401a79e4073fd1cd5a12612775e31774392503f4a62",
-  "sizeBytes": 157248448,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.06/Eagleview-Setup-7.06.exe",
+  "sha256": "16cd47c57409aba330c7bb0d47d3fef5468e8b9d8371cf2bf194fe2bb43407e1",
+  "sizeBytes": 157332921,
   "mandatory": false
 }
