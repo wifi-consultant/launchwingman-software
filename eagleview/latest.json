@@ -1,20 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.06",
+  "version": "7.07",
   "major": 7,
-  "minor": 6,
-  "counter": 706,
+  "minor": 7,
+  "counter": 707,
   "date": "4 December 2026",
   "notes": [
-    "Devices mounted in a rack are shown in a neat stack under the rack (up to 4, then +N) on the plan, the PDF and the JPEG",
-    "Notes: Drop a Note, or Add Notes to Project (date and time in GMT, edit and delete, a PDF layer and an Excel tab)",
-    "Areas: every room of the project in the right panel, found by name, kind (for example toilets) or code, each with its picture",
-    "Room names and numbers on scanned (picture) plans are read far more accurately",
-    "Where a scanned plan hides part of a room's name or number, the Areas card says so instead of guessing"
+    "Correct a room's name or number from its card in the Areas panel; the correction is kept in the project",
+    "An area drawn on a room no longer shows as a second card in the Areas panel",
+    "Scanned plans: room names and numbers read more accurately and faster (numbers in boxes, names with their number, mixed-case names)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.06/Eagleview-Setup-7.06.exe",
-  "sha256": "16cd47c57409aba330c7bb0d47d3fef5468e8b9d8371cf2bf194fe2bb43407e1",
-  "sizeBytes": 157332921,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.07/Eagleview-Setup-7.07.exe",
+  "sha256": "f7c9ca2d30035536bf94febd1e21ec4318b08b78aa4770a3bdf7ab629cb8a799",
+  "sizeBytes": 157377848,
   "mandatory": false
 }
