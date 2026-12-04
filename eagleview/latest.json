@@ -1,18 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.08",
+  "version": "7.09",
   "major": 7,
-  "minor": 8,
-  "counter": 708,
+  "minor": 9,
+  "counter": 709,
   "date": "4 December 2026",
   "notes": [
-    "Areas panel: the link on each room card now reads Rename Area",
-    "Room tags on drawings exported from Revit are read as the drawing groups them (no more merged or swapped tags)",
-    "Scanned venue plans: misread room codes repaired against the plans' own code format"
+    "Dragging an access point now shows its RF live in the same style as the plan (hexagons or heatmap), adjusting to walls as it moves"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.08/Eagleview-Setup-7.08.exe",
-  "sha256": "7f6d2cf34ce1a84628b36d49eca4119d5b773cdcd2f8b95f48f52c429bc13a19",
-  "sizeBytes": 157450648,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.09/Eagleview-Setup-7.09.exe",
+  "sha256": "dbe8675f489c408bf797c672631e511b2c4b06aa68e723eda35ffb3993a86e30",
+  "sizeBytes": 157426237,
   "mandatory": false
 }
