@@ -1,16 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.09",
+  "version": "7.10",
   "major": 7,
-  "minor": 9,
-  "counter": 709,
-  "date": "4 December 2026",
+  "minor": 10,
+  "counter": 710,
+  "date": "5 December 2026",
   "notes": [
-    "Dragging an access point now shows its RF live in the same style as the plan (hexagons or heatmap), adjusting to walls as it moves"
+    "Walls: inside walls on drawings are no longer taken for outside walls, so materials and signal loss are far more accurate",
+    "Windows: dotted lines, seat rows and door openings are no longer read as glass",
+    "Scanned plans: wall materials read much better (lift shafts, cores, partitions, desks) and more doors found",
+    "Rooms drawn automatically are proved on more rooms and always show their true drawn size",
+    "Your wall-type changes from earlier versions are kept"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.09/Eagleview-Setup-7.09.exe",
-  "sha256": "dbe8675f489c408bf797c672631e511b2c4b06aa68e723eda35ffb3993a86e30",
-  "sizeBytes": 157426237,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.10/Eagleview-Setup-7.10.exe",
+  "sha256": "e49db7d451bce79a3dc4e88d3e121cdf3ea33778bfa8947e813caf239263ed43",
+  "sizeBytes": 157492842,
   "mandatory": false
 }
