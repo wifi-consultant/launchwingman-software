@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.11",
+  "version": "7.12",
   "major": 7,
-  "minor": 11,
-  "counter": 711,
-  "date": "5 December 2026",
+  "minor": 12,
+  "counter": 712,
+  "date": "6 December 2026",
   "notes": [
-    "Scanned plans: doors found twice as reliably, and glass on outside walls is now found",
-    "Walls drawn as two thin lines are now found, with their doors",
-    "Fences, dashed lines, desks and note frames are no longer taken for walls; fences are typed as fences",
-    "Very large sheets read much faster (one that never finished now takes about 2 minutes)"
+    "A project you opened before shows its 3D right away after an update, and refreshes in the background",
+    "Many more doors are found, on vector plans and on scanned plans; fences drawn as lines are found",
+    "Areas know what they are: suites, toilets, kiosks, retail, food, outdoor areas; more fields of play and golf",
+    "Switch to switch links: every data cable checks its distance limit by cable, fiber and optic type",
+    "Cables can run between levels through floor holes, shown in 3D",
+    "Exports: Project Notes come first in Excel and PDF; Landscape and Portrait PDF pages are all one size"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.11/Eagleview-Setup-7.11.exe",
-  "sha256": "795e8c4bfb25c865ad6562b7626914beb28ce11e315f5c751ca8c1a1bd076a9f",
-  "sizeBytes": 157503632,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.12/Eagleview-Setup-7.12.exe",
+  "sha256": "9051801c947fad346571caffbc594be89f81b69fb05e246015afc204f8d9198f",
+  "sizeBytes": 157722434,
   "mandatory": false
 }
