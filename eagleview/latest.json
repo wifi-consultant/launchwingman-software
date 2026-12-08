@@ -1,22 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.15",
+  "version": "7.16",
   "major": 7,
-  "minor": 15,
-  "counter": 715,
+  "minor": 16,
+  "counter": 716,
   "date": "8 December 2026",
   "notes": [
-    "Each project now keeps a full context file: location and surroundings, levels, scale, devices by brand and model, Access Points and channels, cables, power, areas and connections",
-    "Radar near the site (USA): nearest weather radars, airports and military sites, shown in the Auto Channel Planner for DFS awareness",
-    "Stadiums and coliseums: key-plan grid lines and seat rows are no longer read as walls; seating is raised as stands in 3D",
-    "Venue overlays: flow arrows are no longer mistaken for objects; screening lanes at gates are recognised",
-    "More room outlines drawn automatically: rooms in two colours, tags with arrow leaders, named shapes",
-    "Objects now take the level of their own sheet; Auto Assign Floor/Levels corrects objects with the wrong level",
-    "The Auto menu is in working order"
+    "Fixed: the 3D view of large stadium and coliseum projects stayed white; it now opens in seconds and stays responsive"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.15/Eagleview-Setup-7.15.exe",
-  "sha256": "7e495a8fa26f9873f7d0119f86db2afdf69d46d41f2e4343772d2d29622d3198",
-  "sizeBytes": 158084541,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.16/Eagleview-Setup-7.16.exe",
+  "sha256": "e851ec10d1169140c28b37c757bbb8bb014c50fa297a8620ad0dbc83f3e02bd0",
+  "sizeBytes": 158073052,
   "mandatory": false
 }
