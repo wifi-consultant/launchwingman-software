@@ -1,23 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.14",
+  "version": "7.15",
   "major": 7,
-  "minor": 14,
-  "counter": 714,
+  "minor": 15,
+  "counter": 715,
   "date": "8 December 2026",
   "notes": [
-    "Excel export now waits until every sheet's areas are read, so the All Areas list is always complete",
-    "Area pictures are prepared in the background right after a project opens",
-    "New: Auto > Auto Assign Floor/Levels sets each sheet's level and building, and lists the sheets you need to assign",
-    "Scale: more sheets proved, wrong printed scales corrected; picture floors of one building prove each other's scale",
-    "Stitching: picture floors of one building are aligned; Auto Align gives the same result every time",
-    "Right click in any text field: Cut, Copy, Paste, Select All",
-    "Add Many: paste a table straight from Excel for racks, switches, Access Points, routers, firewalls and UPS",
-    "Environment: Coliseum added"
+    "Each project now keeps a full context file: location and surroundings, levels, scale, devices by brand and model, Access Points and channels, cables, power, areas and connections",
+    "Radar near the site (USA): nearest weather radars, airports and military sites, shown in the Auto Channel Planner for DFS awareness",
+    "Stadiums and coliseums: key-plan grid lines and seat rows are no longer read as walls; seating is raised as stands in 3D",
+    "Venue overlays: flow arrows are no longer mistaken for objects; screening lanes at gates are recognised",
+    "More room outlines drawn automatically: rooms in two colours, tags with arrow leaders, named shapes",
+    "Objects now take the level of their own sheet; Auto Assign Floor/Levels corrects objects with the wrong level",
+    "The Auto menu is in working order"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.14/Eagleview-Setup-7.14.exe",
-  "sha256": "618bea6f8aa3d66f0ad0650f5e14f7726cef25da0084d89f1148520d97cbe998",
-  "sizeBytes": 157881477,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.15/Eagleview-Setup-7.15.exe",
+  "sha256": "7e495a8fa26f9873f7d0119f86db2afdf69d46d41f2e4343772d2d29622d3198",
+  "sizeBytes": 158084541,
   "mandatory": false
 }
