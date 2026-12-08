@@ -1,16 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.16",
+  "version": "7.17",
   "major": 7,
-  "minor": 16,
-  "counter": 716,
+  "minor": 17,
+  "counter": 717,
   "date": "8 December 2026",
   "notes": [
-    "Fixed: the 3D view of large stadium and coliseum projects stayed white; it now opens in seconds and stays responsive"
+    "Improved: the 3D view of a coliseum: each level's floor follows the building, the lower stands come down to the field, openings show the level below",
+    "Fixed: stairwells drawn through floors where no stair continues",
+    "Fixed: small buildings briefly showed a full rectangle floor in the 3D view"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.16/Eagleview-Setup-7.16.exe",
-  "sha256": "e851ec10d1169140c28b37c757bbb8bb014c50fa297a8620ad0dbc83f3e02bd0",
-  "sizeBytes": 158073052,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.17/Eagleview-Setup-7.17.exe",
+  "sha256": "068929fa6978aa908e93ac36557f733bee2d07bd2e6a105cd6a83797fb267d3b",
+  "sizeBytes": 158131547,
   "mandatory": false
 }
