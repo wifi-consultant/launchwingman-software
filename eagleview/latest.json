@@ -1,19 +1,23 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.13",
+  "version": "7.14",
   "major": 7,
-  "minor": 13,
-  "counter": 713,
-  "date": "7 December 2026",
+  "minor": 14,
+  "counter": 714,
+  "date": "8 December 2026",
   "notes": [
-    "Areas search finds a word by its beginning: typing DIG lists Dignitaries",
-    "Excel export: a new All Areas tab lists every area found, with its name, code and printed size, in ABC order",
-    "Count lines such as \"38 places\" are no longer listed as areas",
-    "Area information is cached, and read again when a floor plan is added"
+    "Excel export now waits until every sheet's areas are read, so the All Areas list is always complete",
+    "Area pictures are prepared in the background right after a project opens",
+    "New: Auto > Auto Assign Floor/Levels sets each sheet's level and building, and lists the sheets you need to assign",
+    "Scale: more sheets proved, wrong printed scales corrected; picture floors of one building prove each other's scale",
+    "Stitching: picture floors of one building are aligned; Auto Align gives the same result every time",
+    "Right click in any text field: Cut, Copy, Paste, Select All",
+    "Add Many: paste a table straight from Excel for racks, switches, Access Points, routers, firewalls and UPS",
+    "Environment: Coliseum added"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.13/Eagleview-Setup-7.13.exe",
-  "sha256": "e558bf4f0adec2603af1d4981dc235c5bb5fc640ed6e19e08193c4a750f6f986",
-  "sizeBytes": 157743741,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.14/Eagleview-Setup-7.14.exe",
+  "sha256": "618bea6f8aa3d66f0ad0650f5e14f7726cef25da0084d89f1148520d97cbe998",
+  "sizeBytes": 157881477,
   "mandatory": false
 }
