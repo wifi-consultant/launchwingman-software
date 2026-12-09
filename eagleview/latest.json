@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.20",
+  "version": "7.21",
   "major": 7,
-  "minor": 20,
-  "counter": 720,
+  "minor": 21,
+  "counter": 721,
   "date": "9 December 2026",
   "notes": [
-    "Improved: the 3D view is about three times smoother to rotate and zoom on large projects",
-    "Improved: the 3D view finishes drawing a large project much sooner and pauses far less while it loads"
+    "Improved: the 3D view opens with far shorter pauses on large venues"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.20/Eagleview-Setup-7.20.exe",
-  "sha256": "25a7bb049fc287f779d8201e9396545d7bd62127a1788e6d916ead95e1cd8fe7",
-  "sizeBytes": 158209274,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.21/Eagleview-Setup-7.21.exe",
+  "sha256": "0fa57186de9bf0344e22b4bd687ca735a135aee710af644bc8f4c8050d3d342e",
+  "sizeBytes": 158183483,
   "mandatory": false
 }
