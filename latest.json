@@ -1,15 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00828.120826",
-  "counter": 828,
+  "version": "1.00829.120826",
+  "counter": 829,
   "major": 1,
   "date": "8 December 2026",
   "notes": [
-    "Wingman AI now comes with your Wingman account: there is no AI key to enter any more. Your Wingman administrator turns it on for your account."
+    "Fixed: on some networks (for example through a VPN) Wingman AI could say your firewall was blocking it although the connection was fine",
+    "Wingman AI now comes with your Wingman account: there is no AI key to enter. Your Wingman administrator turns it on for your account."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00828.120826/Wingman-Setup-1.00828.120826.exe",
-  "sha256": "f7a9fd06c36a26678d1195b5901caee80b21ff8ec772656a53e77217bc11f6ea",
-  "sizeBytes": 302782489,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00829.120826/Wingman-Setup-1.00829.120826.exe",
+  "sha256": "1907a206d6676f84f9cd02d03914f5136472db8ec19fa7ae168e87d14b15e6ee",
+  "sizeBytes": 302785400,
   "mandatory": false
 }
