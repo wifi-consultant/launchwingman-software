@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00831.120926",
-  "counter": 831,
+  "version": "1.00832.120926",
+  "counter": 832,
   "major": 1,
   "date": "9 December 2026",
   "notes": [
+    "Wingman no longer brings up old or failed requests: a request that failed is not repeated, and after a break of more than 10 hours a new conversation starts (your chat stays on screen)",
     "Wingman now keeps its own folder for install and update records (%LOCALAPPDATA%\\Wingman\\Logs), so a problem with an update can be traced: Help > Open logs folder",
-    "Fixed: bold words and headings in Wingman AI answers were invisible (blank spaces) in the light theme",
-    "Wingman AI now comes with your Wingman account: there is no AI key to enter. Your Wingman administrator turns it on for your account."
+    "Fixed: bold words and headings in Wingman AI answers were invisible (blank spaces) in the light theme"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00831.120926/Wingman-Setup-1.00831.120926.exe",
-  "sha256": "6976a2a69c2fc8d06b07c49269bc1402781dd72375544d7eae0937fd4c16f79f",
-  "sizeBytes": 302788726,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00832.120926/Wingman-Setup-1.00832.120926.exe",
+  "sha256": "8cfc91d90166d300f085adea8984a5d220a96f30120aa8d28cc9a4329acf6e69",
+  "sizeBytes": 302790347,
   "mandatory": false
 }
