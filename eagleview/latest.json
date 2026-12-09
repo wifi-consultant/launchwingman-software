@@ -1,18 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.18",
+  "version": "7.19",
   "major": 7,
-  "minor": 18,
-  "counter": 718,
+  "minor": 19,
+  "counter": 719,
   "date": "9 December 2026",
   "notes": [
-    "Fixed: an update could stop without installing or reopening Eagleview; the installer now waits for Eagleview to close and asks if it cannot",
-    "Improved: the 3D view of a stadium bowl now steps down to the field",
-    "Improved: the 3D view no longer pauses while it works out each floor's shape"
+    "Fixed: an interrupted update could leave Eagleview unable to start; an update now never touches the installed version until the new one is complete",
+    "Improved: an Updating window shows while an update installs",
+    "Fixed: running the setup over a damaged install now repairs it",
+    "New: File > Appearance: choose a Light or Dark look for Eagleview (your drawings and exports stay as printed)",
+    "Fixed: after a search, Delete and copy / paste now act on the objects you selected with Ctrl+click"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.18/Eagleview-Setup-7.18.exe",
-  "sha256": "733cd6b54b52508df0700e239c6725fa8f5eb64ae75a2cc360d77a6dc74fa639",
-  "sizeBytes": 158151506,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.19/Eagleview-Setup-7.19.exe",
+  "sha256": "81dd125e2a3d7fa65682d78cc5b5cd8049126742fe1c815b2a07e491675eafd4",
+  "sizeBytes": 158150573,
   "mandatory": false
 }
