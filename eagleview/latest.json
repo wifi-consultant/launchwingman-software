@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.22",
+  "version": "7.23",
   "major": 7,
-  "minor": 22,
-  "counter": 722,
+  "minor": 23,
+  "counter": 723,
   "date": "10 December 2026",
   "notes": [
-    "Improved: an update keeps what the 3D view has already built, so the first 3D view after an update opens as fast as before"
+    "Faster: a large venue's plans are read up to 10 times faster the first time (the Memorial Coliseum: 30 min -> 10 min), with the same results",
+    "Fixed: the 3D view of a project could open missing a level and redo its seating plan; it now draws the same picture every time"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.22/Eagleview-Setup-7.22.exe",
-  "sha256": "266436f59bbec61e69ed647cf773ad347d012392db8341af2cfe4951e8bd58a0",
-  "sizeBytes": 158191015,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.23/Eagleview-Setup-7.23.exe",
+  "sha256": "1f31b25177010f57728a27f44379369f49e3aa7814b2f13084aa86d20c7192ce",
+  "sizeBytes": 158186503,
   "mandatory": false
 }
