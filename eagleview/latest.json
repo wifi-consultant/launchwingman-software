@@ -1,17 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.23",
+  "version": "7.24",
   "major": 7,
-  "minor": 23,
-  "counter": 723,
+  "minor": 24,
+  "counter": 724,
   "date": "10 December 2026",
   "notes": [
-    "Faster: a large venue's plans are read up to 10 times faster the first time (the Memorial Coliseum: 30 min -> 10 min), with the same results",
-    "Fixed: the 3D view of a project could open missing a level and redo its seating plan; it now draws the same picture every time"
+    "Faster: OK, Cancel and Close of object windows, Preferences and the rosters now close at once, also with the 3D view open",
+    "Improved: two roster entries of the same model with a different antenna or setup are now different entries",
+    "Improved: every model you place by hand is added to its roster",
+    "Faster: the Rose Bowl's large sheets are read up to 3 times faster, with the same results"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.23/Eagleview-Setup-7.23.exe",
-  "sha256": "1f31b25177010f57728a27f44379369f49e3aa7814b2f13084aa86d20c7192ce",
-  "sizeBytes": 158186503,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.24/Eagleview-Setup-7.24.exe",
+  "sha256": "cd1babf44b7ad7a34bcaec9a8ed2ff616f97b5fa2c76f00994f0e15efe697d10",
+  "sizeBytes": 158237649,
   "mandatory": false
 }
