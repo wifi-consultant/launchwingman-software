@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00832.120926",
-  "counter": 832,
+  "version": "1.00834.121026",
+  "counter": 834,
   "major": 1,
-  "date": "9 December 2026",
+  "date": "10 December 2026",
   "notes": [
-    "Wingman no longer brings up old or failed requests: a request that failed is not repeated, and after a break of more than 10 hours a new conversation starts (your chat stays on screen)",
-    "Wingman now keeps its own folder for install and update records (%LOCALAPPDATA%\\Wingman\\Logs), so a problem with an update can be traced: Help > Open logs folder",
-    "Fixed: bold words and headings in Wingman AI answers were invisible (blank spaces) in the light theme"
+    "New: Wingman Connect — help another engineer on their network. One of you clicks Wingman Connect (left bar) and gets a code, the other enters it, and the first one chooses which networks to share and for how long.",
+    "Once connected you can ping devices on their network, forward a port to use RDP, Winbox, SSH or Wingman's terminal, open device web pages, or point other apps at the local proxy. Either side can share their networks back and disconnect at any time.",
+    "Nothing is installed in Windows: no VPN adapter and no admin prompt. The connection is encrypted end to end and ends when either side disconnects, when the time runs out, or when Wingman closes.",
+    "Wingman Connect is enabled per account; if yours is not enabled, the screen says so."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00832.120926/Wingman-Setup-1.00832.120926.exe",
-  "sha256": "8cfc91d90166d300f085adea8984a5d220a96f30120aa8d28cc9a4329acf6e69",
-  "sizeBytes": 302790347,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00834.121026/Wingman-Setup-1.00834.121026.exe",
+  "sha256": "bcb61ccbf6c03d6d9397ef524b29889672815ca2cfc034c6ab0fa14ba56c2fec",
+  "sizeBytes": 312796810,
   "mandatory": false
 }
