@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00834.121026",
-  "counter": 834,
+  "version": "1.00835.121026",
+  "counter": 835,
   "major": 1,
   "date": "10 December 2026",
   "notes": [
-    "New: Wingman Connect — help another engineer on their network. One of you clicks Wingman Connect (left bar) and gets a code, the other enters it, and the first one chooses which networks to share and for how long.",
-    "Once connected you can ping devices on their network, forward a port to use RDP, Winbox, SSH or Wingman's terminal, open device web pages, or point other apps at the local proxy. Either side can share their networks back and disconnect at any time.",
-    "Nothing is installed in Windows: no VPN adapter and no admin prompt. The connection is encrypted end to end and ends when either side disconnects, when the time runs out, or when Wingman closes.",
-    "Wingman Connect is enabled per account; if yours is not enabled, the screen says so."
+    "New in Wingman Connect: screen sharing. During a Wingman Connect session click View their screen; they choose which screen to share, and you watch it in a Wingman window. The picture travels only inside your encrypted connection.",
+    "Remote control: from their screen click Request control; they allow it separately. They stay in charge: moving their own mouse or typing pauses you, pressing Esc twice or Stop control takes control back at once.",
+    "While your screen is shared, a coloured frame and a small toolbar show who is watching or controlling, with Stop control and Stop sharing. Windows does not allow controlling administrator windows or security prompts."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00834.121026/Wingman-Setup-1.00834.121026.exe",
-  "sha256": "bcb61ccbf6c03d6d9397ef524b29889672815ca2cfc034c6ab0fa14ba56c2fec",
-  "sizeBytes": 312796810,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00835.121026/Wingman-Setup-1.00835.121026.exe",
+  "sha256": "695aec4e112311db8f6b1d2121b4ba7761574c9ab19ee8a4bdfd81c38d75325f",
+  "sizeBytes": 312808040,
   "mandatory": false
 }
