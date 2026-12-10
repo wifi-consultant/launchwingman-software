@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.21",
+  "version": "7.22",
   "major": 7,
-  "minor": 21,
-  "counter": 721,
-  "date": "9 December 2026",
+  "minor": 22,
+  "counter": 722,
+  "date": "10 December 2026",
   "notes": [
-    "Improved: the 3D view opens with far shorter pauses on large venues"
+    "Improved: an update keeps what the 3D view has already built, so the first 3D view after an update opens as fast as before"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.21/Eagleview-Setup-7.21.exe",
-  "sha256": "0fa57186de9bf0344e22b4bd687ca735a135aee710af644bc8f4c8050d3d342e",
-  "sizeBytes": 158183483,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.22/Eagleview-Setup-7.22.exe",
+  "sha256": "266436f59bbec61e69ed647cf773ad347d012392db8341af2cfe4951e8bd58a0",
+  "sizeBytes": 158191015,
   "mandatory": false
 }
