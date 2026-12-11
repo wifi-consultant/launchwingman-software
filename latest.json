@@ -1,18 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00837.121026",
-  "counter": 837,
+  "version": "1.00838.121026",
+  "counter": 838,
   "major": 1,
   "date": "10 December 2026",
   "notes": [
-    "Wingman Connect is faster. It now picks a nearby exit (Amsterdam first, then London, Kansas, Mumbai) instead of whatever the service chose by location - one session was routed through India, so every frame crossed the world twice.",
-    "It also checks that the relay really works through an exit before using it, and moves to the next one if it does not. That was the cause of a connection that looked alive but never carried anything.",
-    "The screen picture is about a second quicker: it no longer keeps a second of video buffered before catching up, and it sends smaller, more frequent slices.",
-    "Screen sharing now always closes when you stop it or disconnect: the hidden recorder, the coloured frame, the toolbar and the viewing window all go, and control is handed back."
+    "Screen sharing: when the other person stops sharing, the window showing their screen now closes straight away. It used to stay open on their last frame, which could leave their email or a one-time code sitting on your desktop. The reason it ended now appears on the Wingman Connect screen instead, with an Ask again button.",
+    "New expert knowledge: Catalyst 9800 controllers on IOS XE 17.18. Wingman can now advise on 17.18.4a versus 17.18.5, the upgrade path from your running version, the checks that stop an upgrade dead, the access points that no longer join, and the settings that change by themselves - all sourced from Cisco's own release notes, with anything Cisco does not state marked as unverified rather than guessed."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00837.121026/Wingman-Setup-1.00837.121026.exe",
-  "sha256": "4b8f9db3541c4907daf58e5a13b3ceb3ae5575782e1253ed34dd912e53804146",
-  "sizeBytes": 312801525,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00838.121026/Wingman-Setup-1.00838.121026.exe",
+  "sha256": "7762865292a3360d40237047025e6737ab49fb0f94c82c3c5ddd99abcb811c86",
+  "sizeBytes": 312807444,
   "mandatory": false
 }
