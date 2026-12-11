@@ -1,20 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00843.121126",
-  "counter": 843,
+  "version": "1.00847.121126",
+  "counter": 847,
   "major": 1,
   "date": "11 December 2026",
   "notes": [
-    "This update asks for administrator rights once, and Wingman moves to Program Files. That is expected: Wingman now installs for the whole computer so it can set up full network mode without ever prompting you again while you work. Say yes to the Windows prompt during the update.",
-    "Wingman Connect, more time: either of you can ask for +1, +2 or +4 hours and the other person allows it, so neither side can keep the other's network reachable for longer than you both agreed. The buttons are on the Wingman Connect screen.",
-    "Wingman Connect, clipboard while controlling a screen: a Send clipboard button on both sides copies text across, so you can paste a config into the machine you are driving and take output back. Text only, up to 128,000 characters, and only ever when you press the button - your clipboard is never watched or synced on its own. It stops working the moment control ends, and the other person is always told when something lands on their clipboard.",
-    "Wingman Connect, full network mode (new, off by default): turn it on and a Wingman Connect network adapter carries your partner's shared networks, so Windows' own ping, file shares and other vendors' tools reach their devices directly. Your internet and any corporate VPN are untouched - only the shared ranges are routed, only while the session lasts, and everything disappears when it ends. If one of their networks is the same range as yours, Wingman gives it a stand-in address and tells you which one to use.",
-    "Full network mode, stated plainly: tracert shows a single hop, and Wireshark on the adapter sees only your own traffic, not the far side's wire. Everything else in Wingman Connect works exactly as before whether you turn it on or not, including on locked-down work laptops where the adapter cannot be set up.",
-    "Wingman now advises on Catalyst 9800 IOS XE 17.18.4a and 17.18.5: which release to pick, the upgrade path from your running version, the access points that stop joining, the settings 17.18 changes by itself, ISSU and APSP. It will tell you these come from Cisco's release notes rather than our lab, and check specific commands against your controller instead of assuming."
+    "Wingman Connect now shares your networks automatically. When you connect with someone, everything this computer can reach is shared with them, and anything a VPN starts reaching later is shared as it appears - no ticking, no prompts. If you would rather choose each one, untick \"Share my networks automatically\" on the Wingman Connect screen. Anything you untick stays unshared for the rest of the session.",
+    "Worth knowing before you connect: with automatic sharing on, if you join your company VPN during a session, the networks that VPN reaches become reachable by the person you are connected to. Wingman never shares your default route, your internet, or your own computer, and the other side is always warned about anything that is not a private network.",
+    "Wingman Connect now finds the networks a VPN reaches. It used to look only at your network adapters, so a VPN that gives its adapter a single address made its actual networks invisible - the person on the other side could not reach them at all. Wingman now reads the routing table too, and notices within seconds when a VPN connects or drops.",
+    "New on the Wingman Connect screen: Check both sides. The same address often exists on both networks - 192.168.1.x is on half the networks in the world - so Wingman now tries it here and on their side at once and tells you which one answered, instead of quietly reaching your own network when you meant theirs.",
+    "If you are updating from a version older than 1.00843: this update asks for administrator rights once and Wingman moves to Program Files. That is expected - Wingman now installs for the whole computer so it can set up full network mode without ever prompting you again while you work."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00843.121126/Wingman-Setup-1.00843.121126.exe",
-  "sha256": "eea37d9023fc8ba8a9e404a063a5e83f3d85d36ee1da702b7127755e01c5052c",
-  "sizeBytes": 313015262,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00847.121126/Wingman-Setup-1.00847.121126.exe",
+  "sha256": "a297b914b55c9dd06d13a4235d15749377b61fc7bedc9f341c2f28a533fbb6a8",
+  "sizeBytes": 313024612,
   "mandatory": false
 }
