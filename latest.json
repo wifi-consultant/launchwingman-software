@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00835.121026",
-  "counter": 835,
+  "version": "1.00836.121026",
+  "counter": 836,
   "major": 1,
   "date": "10 December 2026",
   "notes": [
-    "New in Wingman Connect: screen sharing. During a Wingman Connect session click View their screen; they choose which screen to share, and you watch it in a Wingman window. The picture travels only inside your encrypted connection.",
-    "Remote control: from their screen click Request control; they allow it separately. They stay in charge: moving their own mouse or typing pauses you, pressing Esc twice or Stop control takes control back at once.",
-    "While your screen is shared, a coloured frame and a small toolbar show who is watching or controlling, with Stop control and Stop sharing. Windows does not allow controlling administrator windows or security prompts."
+    "Wingman Connect fixes, after a full review of the feature before anyone uses it. Disconnect now really ends everything: connections your partner already had open are closed, not just new ones.",
+    "Sharing a network no longer shares your own computer. Ticking your office network used to expose this laptop's own file sharing and remote desktop as well; it does not now. Networks that are not private addresses are flagged before you share them.",
+    "Screen sharing and remote control: control can no longer be granted from a request the other person already cancelled, the Esc-Esc stop and the pause when you touch your own mouse can no longer be silently inactive, keys are released if control ends while you are holding them, and closing Wingman now stops sharing instead of leaving it recording.",
+    "Also: ping works on Windows in any language, device web pages and the proxy are unchanged, and many smaller reliability fixes."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00835.121026/Wingman-Setup-1.00835.121026.exe",
-  "sha256": "695aec4e112311db8f6b1d2121b4ba7761574c9ab19ee8a4bdfd81c38d75325f",
-  "sizeBytes": 312808040,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00836.121026/Wingman-Setup-1.00836.121026.exe",
+  "sha256": "92453e18839fa0fa65715a923626cdf26acc15032818848961a00156b02772d8",
+  "sizeBytes": 312800116,
   "mandatory": false
 }
