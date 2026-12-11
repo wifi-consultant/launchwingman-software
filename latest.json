@@ -1,18 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00840.121126",
-  "counter": 840,
+  "version": "1.00843.121126",
+  "counter": 843,
   "major": 1,
   "date": "11 December 2026",
   "notes": [
-    "Wingman Connect: Request control is now on the Connect screen, next to Show their screen. It used to live only in the top bar of the window showing their screen, where it was easy to miss.",
-    "The button always says what it will do next: Request control, then Cancel request while you wait for them, then Hand back control once they have allowed it.",
-    "Handing control back, or them stopping control, no longer closes their screen - you keep watching. Only they can close it, by stopping sharing.",
-    "The line under the button now tells you where control stands, so you are never guessing whether they have answered."
+    "This update asks for administrator rights once, and Wingman moves to Program Files. That is expected: Wingman now installs for the whole computer so it can set up full network mode without ever prompting you again while you work. Say yes to the Windows prompt during the update.",
+    "Wingman Connect, more time: either of you can ask for +1, +2 or +4 hours and the other person allows it, so neither side can keep the other's network reachable for longer than you both agreed. The buttons are on the Wingman Connect screen.",
+    "Wingman Connect, clipboard while controlling a screen: a Send clipboard button on both sides copies text across, so you can paste a config into the machine you are driving and take output back. Text only, up to 128,000 characters, and only ever when you press the button - your clipboard is never watched or synced on its own. It stops working the moment control ends, and the other person is always told when something lands on their clipboard.",
+    "Wingman Connect, full network mode (new, off by default): turn it on and a Wingman Connect network adapter carries your partner's shared networks, so Windows' own ping, file shares and other vendors' tools reach their devices directly. Your internet and any corporate VPN are untouched - only the shared ranges are routed, only while the session lasts, and everything disappears when it ends. If one of their networks is the same range as yours, Wingman gives it a stand-in address and tells you which one to use.",
+    "Full network mode, stated plainly: tracert shows a single hop, and Wireshark on the adapter sees only your own traffic, not the far side's wire. Everything else in Wingman Connect works exactly as before whether you turn it on or not, including on locked-down work laptops where the adapter cannot be set up.",
+    "Wingman now advises on Catalyst 9800 IOS XE 17.18.4a and 17.18.5: which release to pick, the upgrade path from your running version, the access points that stop joining, the settings 17.18 changes by itself, ISSU and APSP. It will tell you these come from Cisco's release notes rather than our lab, and check specific commands against your controller instead of assuming."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00840.121126/Wingman-Setup-1.00840.121126.exe",
-  "sha256": "11afb00f7c9c23631f5201613d3b12c318f2b3a418056be7c46a4ebb78f5ebf7",
-  "sizeBytes": 312807809,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00843.121126/Wingman-Setup-1.00843.121126.exe",
+  "sha256": "eea37d9023fc8ba8a9e404a063a5e83f3d85d36ee1da702b7127755e01c5052c",
+  "sizeBytes": 313015262,
   "mandatory": false
 }
