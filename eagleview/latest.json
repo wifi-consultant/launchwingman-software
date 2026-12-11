@@ -1,19 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.24",
+  "version": "7.25",
   "major": 7,
-  "minor": 24,
-  "counter": 724,
-  "date": "10 December 2026",
+  "minor": 25,
+  "counter": 725,
+  "date": "11 December 2026",
   "notes": [
-    "Faster: OK, Cancel and Close of object windows, Preferences and the rosters now close at once, also with the 3D view open",
-    "Improved: two roster entries of the same model with a different antenna or setup are now different entries",
-    "Improved: every model you place by hand is added to its roster",
-    "Faster: the Rose Bowl's large sheets are read up to 3 times faster, with the same results"
+    "Share files: a dropped connection is tried again up to 3 times on its own; if it still fails, a clear message says what happened (stopped responding, interrupted, no internet) instead of the Windows error text",
+    "The 3D view no longer keeps redrawing after it has finished building: Eagleview stays idle and its memory stays flat with the 3D view open"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.24/Eagleview-Setup-7.24.exe",
-  "sha256": "cd1babf44b7ad7a34bcaec9a8ed2ff616f97b5fa2c76f00994f0e15efe697d10",
-  "sizeBytes": 158237649,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.25/Eagleview-Setup-7.25.exe",
+  "sha256": "c1197e5927d4bb1c63abcf6ac29b09325832e82e36fddf549bf919b52aaeaf2d",
+  "sizeBytes": 158323118,
   "mandatory": false
 }
