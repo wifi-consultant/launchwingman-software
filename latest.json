@@ -6,7 +6,9 @@
   "major": 1,
   "date": "11 December 2026",
   "notes": [
-    "-"
+    "Fixed: \"Wingman Connect could not read this request\" when you click Allow, or when you choose which networks to share. That one message covered five different problems and told you none of them. Wingman now checks before sending and says exactly what is wrong and what to do - for example that more than 16 networks are selected and how many to untick, or that a range is wider than a /8 and why that one is not carried.",
+    "Automatic sharing no longer gives up when there are too many networks. A session carries up to 16, so Wingman shares the first 16 - your own networks first - and records the ones it left out, instead of sharing nothing at all.",
+    "If sharing your networks fails for any other reason, it now says so on the Wingman Connect screen instead of failing quietly."
   ],
   "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00849.121126/Wingman-Setup-1.00849.121126.exe",
   "sha256": "bec8d3951e60d905ef3a6560d02c363a5092fdf499c054128d883af72691cbf2",
