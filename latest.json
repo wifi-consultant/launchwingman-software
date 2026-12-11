@@ -1,19 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00847.121126",
-  "counter": 847,
+  "version": "1.00849.121126",
+  "counter": 849,
   "major": 1,
   "date": "11 December 2026",
   "notes": [
-    "Wingman Connect now shares your networks automatically. When you connect with someone, everything this computer can reach is shared with them, and anything a VPN starts reaching later is shared as it appears - no ticking, no prompts. If you would rather choose each one, untick \"Share my networks automatically\" on the Wingman Connect screen. Anything you untick stays unshared for the rest of the session.",
-    "Worth knowing before you connect: with automatic sharing on, if you join your company VPN during a session, the networks that VPN reaches become reachable by the person you are connected to. Wingman never shares your default route, your internet, or your own computer, and the other side is always warned about anything that is not a private network.",
-    "Wingman Connect now finds the networks a VPN reaches. It used to look only at your network adapters, so a VPN that gives its adapter a single address made its actual networks invisible - the person on the other side could not reach them at all. Wingman now reads the routing table too, and notices within seconds when a VPN connects or drops.",
-    "New on the Wingman Connect screen: Check both sides. The same address often exists on both networks - 192.168.1.x is on half the networks in the world - so Wingman now tries it here and on their side at once and tells you which one answered, instead of quietly reaching your own network when you meant theirs.",
-    "If you are updating from a version older than 1.00843: this update asks for administrator rights once and Wingman moves to Program Files. That is expected - Wingman now installs for the whole computer so it can set up full network mode without ever prompting you again while you work."
+    "-"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00847.121126/Wingman-Setup-1.00847.121126.exe",
-  "sha256": "a297b914b55c9dd06d13a4235d15749377b61fc7bedc9f341c2f28a533fbb6a8",
-  "sizeBytes": 313024612,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00849.121126/Wingman-Setup-1.00849.121126.exe",
+  "sha256": "bec8d3951e60d905ef3a6560d02c363a5092fdf499c054128d883af72691cbf2",
+  "sizeBytes": 313034990,
   "mandatory": false
 }
