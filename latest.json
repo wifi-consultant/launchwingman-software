@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00849.121126",
-  "counter": 849,
+  "version": "1.00852.121426",
+  "counter": 852,
   "major": 1,
-  "date": "11 December 2026",
+  "date": "14 December 2026",
   "notes": [
-    "Fixed: \"Wingman Connect could not read this request\" when you click Allow, or when you choose which networks to share. That one message covered five different problems and told you none of them. Wingman now checks before sending and says exactly what is wrong and what to do - for example that more than 16 networks are selected and how many to untick, or that a range is wider than a /8 and why that one is not carried.",
-    "Automatic sharing no longer gives up when there are too many networks. A session carries up to 16, so Wingman shares the first 16 - your own networks first - and records the ones it left out, instead of sharing nothing at all.",
-    "If sharing your networks fails for any other reason, it now says so on the Wingman Connect screen instead of failing quietly."
+    "Choosing which networks to share is now done for you. Everything Wingman finds is already ticked, so you untick anything you would rather keep to yourself instead of hunting for what to add.",
+    "Wingman no longer asks you to do arithmetic. A session carries 16 networks, and if you have more than that - common on a corporate VPN, where a laptop can reach hundreds - Wingman summarises them into covering ranges until they fit, and tells you what it did. Nothing is lost: a summary covers every network inside it.",
+    "Networks are now grouped by the adapter that reaches them, the way you would read a routing table. A VPN with 180 routes is one line that you can summarise as a single range or open up to pick from. There is a filter box, a Reset, and a live count of how many of the 16 you have used."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00849.121126/Wingman-Setup-1.00849.121126.exe",
-  "sha256": "bec8d3951e60d905ef3a6560d02c363a5092fdf499c054128d883af72691cbf2",
-  "sizeBytes": 313034990,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00852.121426/Wingman-Setup-1.00852.121426.exe",
+  "sha256": "38d8727cdc69972052142cb78cf313f3a5be29189d05d7fc27f0b09961a9a845",
+  "sizeBytes": 313027536,
   "mandatory": false
 }
