@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00853.121426",
-  "counter": 853,
+  "version": "1.00856.121426",
+  "counter": 856,
   "major": 1,
   "date": "14 December 2026",
   "notes": [
-    "Full network mode is now easy to find. It shows on the Wingman Connect screen before you connect, telling you whether this computer is ready for it, and stays visible during a session while you wait for the other person to share a network.",
-    "The install log is back where Help > Open logs folder looks for it. Since Wingman began installing for the whole computer it had been written to a folder nobody checks.",
-    "Behind the scenes: Wingman Connect is being prepared to carry up to 64 networks in one session instead of 16, and to explain exactly why a network could not be shared."
+    "Full network mode: when the other person shares a wide range such as 192.168.0.0/16 and your own network is a small part of it, their devices are now reachable by their real addresses. Before, the whole range was hidden behind stand-in addresses and an address like 192.168.1.133 quietly went to your own network instead.",
+    "Full network mode now keeps itself right. If you change Wi-Fi, connect or drop a VPN, or the other person shares more networks, Wingman re-plans the routes by itself instead of switching off and waiting for you to turn it on again.",
+    "Stand-in addresses are used only for the part that truly collides with your own network, and a range already covered by a wider one no longer gets a needless stand-in."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00853.121426/Wingman-Setup-1.00853.121426.exe",
-  "sha256": "a20b45947c235ad354b01a6ba76d9f9b3d99f3bce0ba0da45bd9b274617f5e3d",
-  "sizeBytes": 313027598,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00856.121426/Wingman-Setup-1.00856.121426.exe",
+  "sha256": "2ced0d5b41c7279c91b79a4adf03044d33f3c0304a698b6c53c486b144167ca3",
+  "sizeBytes": 313039591,
   "mandatory": false
 }
