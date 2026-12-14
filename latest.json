@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00852.121426",
-  "counter": 852,
+  "version": "1.00853.121426",
+  "counter": 853,
   "major": 1,
   "date": "14 December 2026",
   "notes": [
-    "Choosing which networks to share is now done for you. Everything Wingman finds is already ticked, so you untick anything you would rather keep to yourself instead of hunting for what to add.",
-    "Wingman no longer asks you to do arithmetic. A session carries 16 networks, and if you have more than that - common on a corporate VPN, where a laptop can reach hundreds - Wingman summarises them into covering ranges until they fit, and tells you what it did. Nothing is lost: a summary covers every network inside it.",
-    "Networks are now grouped by the adapter that reaches them, the way you would read a routing table. A VPN with 180 routes is one line that you can summarise as a single range or open up to pick from. There is a filter box, a Reset, and a live count of how many of the 16 you have used."
+    "Full network mode is now easy to find. It shows on the Wingman Connect screen before you connect, telling you whether this computer is ready for it, and stays visible during a session while you wait for the other person to share a network.",
+    "The install log is back where Help > Open logs folder looks for it. Since Wingman began installing for the whole computer it had been written to a folder nobody checks.",
+    "Behind the scenes: Wingman Connect is being prepared to carry up to 64 networks in one session instead of 16, and to explain exactly why a network could not be shared."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00852.121426/Wingman-Setup-1.00852.121426.exe",
-  "sha256": "38d8727cdc69972052142cb78cf313f3a5be29189d05d7fc27f0b09961a9a845",
-  "sizeBytes": 313027536,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00853.121426/Wingman-Setup-1.00853.121426.exe",
+  "sha256": "a20b45947c235ad354b01a6ba76d9f9b3d99f3bce0ba0da45bd9b274617f5e3d",
+  "sizeBytes": 313027598,
   "mandatory": false
 }
