@@ -1,17 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.25",
+  "version": "7.26",
   "major": 7,
-  "minor": 25,
-  "counter": 725,
-  "date": "11 December 2026",
+  "minor": 26,
+  "counter": 726,
+  "date": "15 December 2026",
   "notes": [
-    "Share files: a dropped connection is tried again up to 3 times on its own; if it still fails, a clear message says what happened (stopped responding, interrupted, no internet) instead of the Windows error text",
-    "The 3D view no longer keeps redrawing after it has finished building: Eagleview stays idle and its memory stays flat with the 3D view open"
+    "Object Library: a panel on the left of the plan with your own configured objects in stencils; drag one onto the plan, or click it and click the plan, or pick it under Drop an Object",
+    "Save a placed object to the library with a right click, add roster entries with Add to Library, import another project's rosters or a colleague's stencil file",
+    "The library is filled from each project's rosters the first time you open it, and lives in Documents\\Wingman Eagleview\\Object Library: updates, downgrades and deleted projects never touch it",
+    "Deleting an Access Point model with Delete... beside the Model box now also removes it from the Access Point Roster, in the same undo step"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.25/Eagleview-Setup-7.25.exe",
-  "sha256": "c1197e5927d4bb1c63abcf6ac29b09325832e82e36fddf549bf919b52aaeaf2d",
-  "sizeBytes": 158323118,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.26/Eagleview-Setup-7.26.exe",
+  "sha256": "feffc6fe06de0da7380fe80691adfd2f5db095c3f33d632e14b6ed99432064a2",
+  "sizeBytes": 158307710,
   "mandatory": false
 }
