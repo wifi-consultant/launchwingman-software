@@ -1,17 +1,15 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00856.121426",
-  "counter": 856,
+  "version": "1.00857.121526",
+  "counter": 857,
   "major": 1,
-  "date": "14 December 2026",
+  "date": "15 December 2026",
   "notes": [
-    "Full network mode: when the other person shares a wide range such as 192.168.0.0/16 and your own network is a small part of it, their devices are now reachable by their real addresses. Before, the whole range was hidden behind stand-in addresses and an address like 192.168.1.133 quietly went to your own network instead.",
-    "Full network mode now keeps itself right. If you change Wi-Fi, connect or drop a VPN, or the other person shares more networks, Wingman re-plans the routes by itself instead of switching off and waiting for you to turn it on again.",
-    "Stand-in addresses are used only for the part that truly collides with your own network, and a range already covered by a wider one no longer gets a needless stand-in."
+    "Wingman Connect: the full network mode card is cleaner — it shows the routes without the long explanations"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00856.121426/Wingman-Setup-1.00856.121426.exe",
-  "sha256": "2ced0d5b41c7279c91b79a4adf03044d33f3c0304a698b6c53c486b144167ca3",
-  "sizeBytes": 313039591,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00857.121526/Wingman-Setup-1.00857.121526.exe",
+  "sha256": "31820d8a3bccae99193a5dd05345d8b752c499274121f4eea8443baf7103d70f",
+  "sizeBytes": 313034087,
   "mandatory": false
 }
