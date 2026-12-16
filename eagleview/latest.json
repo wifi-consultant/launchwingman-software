@@ -1,16 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.28",
+  "version": "7.29",
   "major": 7,
-  "minor": 28,
-  "counter": 728,
+  "minor": 29,
+  "counter": 729,
   "date": "16 December 2026",
   "notes": [
-    "New: Auto > Auto Match to Satellite runs the automatic satellite match on request and shows the result in a window: what agreed, or why nothing was applied and what is missing"
+    "New: a cable can run between any two floors. When the riser stands on several levels you choose the level the cable comes out on, for example from floor 8 straight to floor 1",
+    "New: a cable can cross several floors in steps, for example down one riser to a middle floor, across it to another riser, then down again. Lengths, fiber loss, Excel and the 3D view count every part",
+    "New: Draw a Cable > Riser places one riser on several levels in one step: the floor above, the floor below, both, all floors, or the levels you tick",
+    "New: in the 3D view a cable between floors stays visible through the floors it passes and carries a label with its name, type and length. Fiber cables show a fine line along their middle",
+    "New: when a new fiber cable is too long for its type, the warning names the fiber type that reaches and offers a button to switch to it",
+    "Fixed: the length warning and the duplicate cable check now come after the last leg of a cable between floors, the fiber loss counts the whole cable, and a second cable between the same two devices drawn from the other floor is noticed"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.28/Eagleview-Setup-7.28.exe",
-  "sha256": "0ad4e3cff04405659f9638c2181a9a035cb62e6e0ccc84dc01a72da0373116fc",
-  "sizeBytes": 158358153,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.29/Eagleview-Setup-7.29.exe",
+  "sha256": "f51876a706f87eb786c83a5cb265d288ada5b6307b7dd0c2be838ad7132e82eb",
+  "sizeBytes": 158358585,
   "mandatory": false
 }
