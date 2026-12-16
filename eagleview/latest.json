@@ -1,19 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.27",
+  "version": "7.28",
   "major": 7,
-  "minor": 27,
-  "counter": 727,
+  "minor": 28,
+  "counter": 728,
   "date": "16 December 2026",
   "notes": [
-    "Auto Match to Satellite now proves a match before applying it: it reads every aligned sheet of the building and asks several independent witnesses (the site's buildings, the names printed on the plan, the shapes around the venue, the picture's outline, the north arrow)",
-    "A match is applied only when two witnesses that stand on different evidence agree; the status line names them, or says why nothing was applied",
-    "Venues whose map outline is the grounds and not the building (a stadium bowl) can now be matched from their site sheet",
-    "New: Auto > Auto Cable All Access Points cables every Access Point that has no cable to its nearest rack in one go (one Undo step); what could not be cabled and cables over their length limit are listed at the end"
+    "New: Auto > Auto Match to Satellite runs the automatic satellite match on request and shows the result in a window: what agreed, or why nothing was applied and what is missing"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.27/Eagleview-Setup-7.27.exe",
-  "sha256": "1d13d0375fcb9316a77937f4610ff8fe0f1ced27284ca83b610c45e74ddd5765",
-  "sizeBytes": 158331086,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.28/Eagleview-Setup-7.28.exe",
+  "sha256": "0ad4e3cff04405659f9638c2181a9a035cb62e6e0ccc84dc01a72da0373116fc",
+  "sizeBytes": 158358153,
   "mandatory": false
 }
