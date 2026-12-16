@@ -1,20 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.32",
+  "version": "7.33",
   "major": 7,
-  "minor": 32,
-  "counter": 732,
+  "minor": 33,
+  "counter": 733,
   "date": "16 December 2026",
   "notes": [
-    "Rack stack: click the +N tile under a rack to see every mounted device on its own row and edit it; click \"less\" to fold the list again.",
-    "Unmount from the plan: right click a mounted device for Unmount from its rack, or right click a rack for Unmount all devices. The devices stay on the plan and Undo puts them back.",
-    "Racks: Add rack item now offers three ready items in its Object list: Fiber Patch Panel, Copper Patch Panel and Cable Management, each with its colour. You can still change the name, size and colour.",
-    "A UPS can have any number of outlets (7, for example), and its outlets can be listed by receptacle type, such as 6 x NEMA 5-15R + 1 x NEMA L5-30R.",
-    "A UPS now has an Input Connection and its battery runtime at full load and at half load."
+    "Detailed Rack: hover over a device or item to see a card with what it is, where it sits, its details and its power.",
+    "Object Library: rack items (patch panels, cable managers, shelves) can now be kept in the library. Right click an item in the Detailed Rack and choose Save to Object Library, or right click a stencil and choose New rack item.",
+    "Add rack item lists your library's rack items after the pre-built ones, and a rack item dragged from the library onto a Network Rack opens Add rack item already filled in at the first free unit."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.32/Eagleview-Setup-7.32.exe",
-  "sha256": "1149eb69c5bf7b226d5961aefae6ccabaddcab16a950371409e006ab552c340f",
-  "sizeBytes": 158428763,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.33/Eagleview-Setup-7.33.exe",
+  "sha256": "52b684a30c5a2d65d73c1b1f4d07a8f268a3791ebc6158b9c60c659ceac0649c",
+  "sizeBytes": 158428150,
   "mandatory": false
 }
