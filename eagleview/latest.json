@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.26",
+  "version": "7.27",
   "major": 7,
-  "minor": 26,
-  "counter": 726,
-  "date": "15 December 2026",
+  "minor": 27,
+  "counter": 727,
+  "date": "16 December 2026",
   "notes": [
-    "Object Library: a panel on the left of the plan with your own configured objects in stencils; drag one onto the plan, or click it and click the plan, or pick it under Drop an Object",
-    "Save a placed object to the library with a right click, add roster entries with Add to Library, import another project's rosters or a colleague's stencil file",
-    "The library is filled from each project's rosters the first time you open it, and lives in Documents\\Wingman Eagleview\\Object Library: updates, downgrades and deleted projects never touch it",
-    "Deleting an Access Point model with Delete... beside the Model box now also removes it from the Access Point Roster, in the same undo step"
+    "Auto Match to Satellite now proves a match before applying it: it reads every aligned sheet of the building and asks several independent witnesses (the site's buildings, the names printed on the plan, the shapes around the venue, the picture's outline, the north arrow)",
+    "A match is applied only when two witnesses that stand on different evidence agree; the status line names them, or says why nothing was applied",
+    "Venues whose map outline is the grounds and not the building (a stadium bowl) can now be matched from their site sheet",
+    "New: Auto > Auto Cable All Access Points cables every Access Point that has no cable to its nearest rack in one go (one Undo step); what could not be cabled and cables over their length limit are listed at the end"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.26/Eagleview-Setup-7.26.exe",
-  "sha256": "feffc6fe06de0da7380fe80691adfd2f5db095c3f33d632e14b6ed99432064a2",
-  "sizeBytes": 158307710,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.27/Eagleview-Setup-7.27.exe",
+  "sha256": "1d13d0375fcb9316a77937f4610ff8fe0f1ced27284ca83b610c45e74ddd5765",
+  "sizeBytes": 158331086,
   "mandatory": false
 }
