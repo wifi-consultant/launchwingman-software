@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.30",
+  "version": "7.31",
   "major": 7,
-  "minor": 30,
-  "counter": 730,
+  "minor": 31,
+  "counter": 731,
   "date": "16 December 2026",
   "notes": [
-    "Object Library: an object you picked can be let go: press Esc (also while typing in the search box), click it again, right click the plan, or choose a tool. Esc or releasing back over the library cancels a drag.",
-    "Floors stay lined up: when a sheet's scale is corrected, its floor alignment now refits itself from your alignment points, also when a project opens. Risers, cables between floors and the 3D view follow.",
-    "The Align Floors button no longer turns green over a poor alignment: more than 0.5 m off its own points keeps it red, and the status line says by how much."
+    "Object Library: Export has a new first entry, All objects in Library. It writes one file with every object and its stencil; Import puts each object back into its own stencil.",
+    "Auto Align follows the scale: when the scale of an automatically aligned sheet is corrected, Auto Align reads those sheets again at the new scale, in the background."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.30/Eagleview-Setup-7.30.exe",
-  "sha256": "d176a89cf399903c65f44f2127d1ad4b5528730ce5e85437261b85b48f8e2a02",
-  "sizeBytes": 158420847,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.31/Eagleview-Setup-7.31.exe",
+  "sha256": "754f0811d5cbeceefe95d40cd07fe7edcf4c82d4cd96f3db1eb75fed90b4fc91",
+  "sizeBytes": 158441299,
   "mandatory": false
 }
