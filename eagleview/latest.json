@@ -1,21 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.29",
+  "version": "7.30",
   "major": 7,
-  "minor": 29,
-  "counter": 729,
+  "minor": 30,
+  "counter": 730,
   "date": "16 December 2026",
   "notes": [
-    "New: a cable can run between any two floors. When the riser stands on several levels you choose the level the cable comes out on, for example from floor 8 straight to floor 1",
-    "New: a cable can cross several floors in steps, for example down one riser to a middle floor, across it to another riser, then down again. Lengths, fiber loss, Excel and the 3D view count every part",
-    "New: Draw a Cable > Riser places one riser on several levels in one step: the floor above, the floor below, both, all floors, or the levels you tick",
-    "New: in the 3D view a cable between floors stays visible through the floors it passes and carries a label with its name, type and length. Fiber cables show a fine line along their middle",
-    "New: when a new fiber cable is too long for its type, the warning names the fiber type that reaches and offers a button to switch to it",
-    "Fixed: the length warning and the duplicate cable check now come after the last leg of a cable between floors, the fiber loss counts the whole cable, and a second cable between the same two devices drawn from the other floor is noticed"
+    "Object Library: an object you picked can be let go: press Esc (also while typing in the search box), click it again, right click the plan, or choose a tool. Esc or releasing back over the library cancels a drag.",
+    "Floors stay lined up: when a sheet's scale is corrected, its floor alignment now refits itself from your alignment points, also when a project opens. Risers, cables between floors and the 3D view follow.",
+    "The Align Floors button no longer turns green over a poor alignment: more than 0.5 m off its own points keeps it red, and the status line says by how much."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.29/Eagleview-Setup-7.29.exe",
-  "sha256": "f51876a706f87eb786c83a5cb265d288ada5b6307b7dd0c2be838ad7132e82eb",
-  "sizeBytes": 158358585,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.30/Eagleview-Setup-7.30.exe",
+  "sha256": "d176a89cf399903c65f44f2127d1ad4b5528730ce5e85437261b85b48f8e2a02",
+  "sizeBytes": 158420847,
   "mandatory": false
 }
