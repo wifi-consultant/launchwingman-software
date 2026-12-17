@@ -1,19 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.34",
+  "version": "7.35",
   "major": 7,
-  "minor": 34,
-  "counter": 734,
+  "minor": 35,
+  "counter": 735,
   "date": "17 December 2026",
   "notes": [
-    "Object Library: a model you add to a project (in a roster, or by placing a configured object) now goes into My Library by itself.",
-    "Choosing a tool while Drop an Object is armed now lets the object go, so the tool gets your next click.",
-    "With the Auto Naming Convention on, a Network Switch mounted in a rack is named after its rack and position, like MEM-L08-NERc-03.1-FEN9524-01: the switch at the highest rack unit is -01, the next one down -02. Names you typed yourself are never changed, and Access Point names stay as they are.",
-    "To name the switches already mounted in a project, open File > Preferences and press OK."
+    "Detailed Rack: a long switch name now shows its own part (for example FEN9524-01) in its row instead of being cut to the same beginning as its neighbours. Hover the row for the full name.",
+    "A project now keeps a fuller record of how its racks, switches, UPS and Access Points are mounted, cabled and named. Nothing changes on screen."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.34/Eagleview-Setup-7.34.exe",
-  "sha256": "afc66927121a934f3cae8f848520820d7055f8feee662ccc61e2b73b0288ba0d",
-  "sizeBytes": 158436283,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.35/Eagleview-Setup-7.35.exe",
+  "sha256": "f4c6eadba94f6182dbb8e425d749823c59da0019d3c44ec1320b18ead8140894",
+  "sizeBytes": 158524859,
   "mandatory": false
 }
