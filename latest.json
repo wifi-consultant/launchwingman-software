@@ -1,15 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "1.00857.121526",
-  "counter": 857,
+  "version": "1.00858.121726",
+  "counter": 858,
   "major": 1,
-  "date": "15 December 2026",
+  "date": "17 December 2026",
   "notes": [
-    "Wingman Connect: the full network mode card is cleaner — it shows the routes without the long explanations"
+    "Wingman Connect: each Wingman now knows the other computer — its name, Windows version and the serial cables plugged into it",
+    "Serial cables on the other computer show up in Serial Interfaces and New Terminal as wmc: ports and open like local ones",
+    "Wingman AI is aware of the Wingman Connect session and can run commands on the other computer (never as administrator)",
+    "You see everything the other side runs on your computer, with Stop and a switch to turn it off"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00857.121526/Wingman-Setup-1.00857.121526.exe",
-  "sha256": "31820d8a3bccae99193a5dd05345d8b752c499274121f4eea8443baf7103d70f",
-  "sizeBytes": 313034087,
+  "installerUrl": "https://github.com/wifi-consultant/wingman-downloads/releases/download/v1.00858.121726/Wingman-Setup-1.00858.121726.exe",
+  "sha256": "4e9ada8ed5bc579ea929ebf299567f3cb8daa9b872b88814e7190012f25d660a",
+  "sizeBytes": 313030649,
   "mandatory": false
 }
