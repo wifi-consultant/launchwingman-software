@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.35",
+  "version": "7.36",
   "major": 7,
-  "minor": 35,
-  "counter": 735,
+  "minor": 36,
+  "counter": 736,
   "date": "17 December 2026",
   "notes": [
-    "Detailed Rack: a long switch name now shows its own part (for example FEN9524-01) in its row instead of being cut to the same beginning as its neighbours. Hover the row for the full name.",
-    "A project now keeps a fuller record of how its racks, switches, UPS and Access Points are mounted, cabled and named. Nothing changes on screen."
+    "The project reading through your Wingman account now receives the whole project record (every object, cable, rack and rule), not only its beginning.",
+    "A project's own record now also holds what you typed on each object, cable and area (notes, serial number, MAC, IP, VLAN, colour and the like). Nothing changes on screen."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.35/Eagleview-Setup-7.35.exe",
-  "sha256": "f4c6eadba94f6182dbb8e425d749823c59da0019d3c44ec1320b18ead8140894",
-  "sizeBytes": 158524859,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.36/Eagleview-Setup-7.36.exe",
+  "sha256": "cab41f84f7818932ae3abb9c94745b8424a7a7567ba7e0db9ea39ba9c6ff84d1",
+  "sizeBytes": 158529712,
   "mandatory": false
 }
