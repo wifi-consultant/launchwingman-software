@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.33",
+  "version": "7.34",
   "major": 7,
-  "minor": 33,
-  "counter": 733,
-  "date": "16 December 2026",
+  "minor": 34,
+  "counter": 734,
+  "date": "17 December 2026",
   "notes": [
-    "Detailed Rack: hover over a device or item to see a card with what it is, where it sits, its details and its power.",
-    "Object Library: rack items (patch panels, cable managers, shelves) can now be kept in the library. Right click an item in the Detailed Rack and choose Save to Object Library, or right click a stencil and choose New rack item.",
-    "Add rack item lists your library's rack items after the pre-built ones, and a rack item dragged from the library onto a Network Rack opens Add rack item already filled in at the first free unit."
+    "Object Library: a model you add to a project (in a roster, or by placing a configured object) now goes into My Library by itself.",
+    "Choosing a tool while Drop an Object is armed now lets the object go, so the tool gets your next click.",
+    "With the Auto Naming Convention on, a Network Switch mounted in a rack is named after its rack and position, like MEM-L08-NERc-03.1-FEN9524-01: the switch at the highest rack unit is -01, the next one down -02. Names you typed yourself are never changed, and Access Point names stay as they are.",
+    "To name the switches already mounted in a project, open File > Preferences and press OK."
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.33/Eagleview-Setup-7.33.exe",
-  "sha256": "52b684a30c5a2d65d73c1b1f4d07a8f268a3791ebc6158b9c60c659ceac0649c",
-  "sizeBytes": 158428150,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.34/Eagleview-Setup-7.34.exe",
+  "sha256": "afc66927121a934f3cae8f848520820d7055f8feee662ccc61e2b73b0288ba0d",
+  "sizeBytes": 158436283,
   "mandatory": false
 }
