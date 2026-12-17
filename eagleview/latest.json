@@ -1,21 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.37",
+  "version": "7.38",
   "major": 7,
-  "minor": 37,
-  "counter": 737,
+  "minor": 38,
+  "counter": 738,
   "date": "17 December 2026",
   "notes": [
-    "Object Library: a Network Rack can carry its rack layout. Drag it onto the plan and the rack arrives with its devices created, configured and mounted, in one Undo step. Drop it on a placed rack of the same Rack Units and that rack takes the layout.",
-    "Object Library: get a rack with its layout in by Save to Object Library on a rack that holds something, by Add to Library in the Rack Layouts window, or from a plain library rack's right click > New with a rack layout. Edit layout... changes it in the library.",
-    "Object Library: every row reads Brand + Model, then what matters (antenna, outlets and form factor, ports and speed, rack type and layout).",
-    "Object Library: an Edit that would make an object identical to another one is refused.",
-    "Object Library: editing an object also changes the matching objects already placed in the open project, in one Undo step.",
-    "Rack Roster: a new Rack Units column between Rack Type and Layout."
+    "Auto Cable is PoE aware and capacity aware: it picks the rack that has a switch port for the object (PoE, speed, a free port) inside 90 m and says which nearer rack it passed over",
+    "In a rack, a Network Switch comes before a Router, Firewall or Controller, and a switch that gives the object its PoE and speed before one that does not",
+    "Project Preferences > Switch ports for Auto Cable: fill one switch then the next or balance across the rack's switches; any free port, only the first ports or only the last ports of each switch",
+    "Auto Cable All Access Points lists the ports to look at once",
+    "A rack placed on several sheets shows its mounted devices under it on every sheet"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.37/Eagleview-Setup-7.37.exe",
-  "sha256": "98e9965cc19e805d56bca3ce3d414b84d4a4cc7f74f4c224a1a042875e145367",
-  "sizeBytes": 158538909,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.38/Eagleview-Setup-7.38.exe",
+  "sha256": "fd414c07d1ba6466d7a10dad03a2335451fa9baba966d357dc5a33f2c901884d",
+  "sizeBytes": 158540232,
   "mandatory": false
 }
