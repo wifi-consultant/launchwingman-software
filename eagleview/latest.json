@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.38",
+  "version": "7.39",
   "major": 7,
-  "minor": 38,
-  "counter": 738,
-  "date": "17 December 2026",
+  "minor": 39,
+  "counter": 739,
+  "date": "18 December 2026",
   "notes": [
-    "Auto Cable is PoE aware and capacity aware: it picks the rack that has a switch port for the object (PoE, speed, a free port) inside 90 m and says which nearer rack it passed over",
-    "In a rack, a Network Switch comes before a Router, Firewall or Controller, and a switch that gives the object its PoE and speed before one that does not",
-    "Project Preferences > Switch ports for Auto Cable: fill one switch then the next or balance across the rack's switches; any free port, only the first ports or only the last ports of each switch",
-    "Auto Cable All Access Points lists the ports to look at once",
-    "A rack placed on several sheets shows its mounted devices under it on every sheet"
+    "A code audit of Eagleview: about fifty bugs fixed, each with a regression check",
+    "A switch mounted in a rack now counts the PoE of the objects cabled to its rack, and a cable to a rack on another sheet takes its switch port",
+    "Reordering or removing floor plan files keeps drawn walls, holes and cables on the right sheets; Replace floor plan keeps the rosters, rack layouts and project notes",
+    "Import Ekahau never deletes a drawn wall; the Excel export no longer fails on a stray character",
+    "A scale bar in feet reads the feet scale (1/8 inch = 1 foot is 1:96); a new wall shows in the RF heatmap at once"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.38/Eagleview-Setup-7.38.exe",
-  "sha256": "fd414c07d1ba6466d7a10dad03a2335451fa9baba966d357dc5a33f2c901884d",
-  "sizeBytes": 158540232,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.39/Eagleview-Setup-7.39.exe",
+  "sha256": "04723441e1e874c5cd16a39046500b51aab2bfd6202c3ac2fa413e9dfc2f6420",
+  "sizeBytes": 158583019,
   "mandatory": false
 }
