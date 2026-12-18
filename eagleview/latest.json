@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.39",
+  "version": "7.40",
   "major": 7,
-  "minor": 39,
-  "counter": 739,
+  "minor": 40,
+  "counter": 740,
   "date": "18 December 2026",
   "notes": [
-    "A code audit of Eagleview: about fifty bugs fixed, each with a regression check",
-    "A switch mounted in a rack now counts the PoE of the objects cabled to its rack, and a cable to a rack on another sheet takes its switch port",
-    "Reordering or removing floor plan files keeps drawn walls, holes and cables on the right sheets; Replace floor plan keeps the rosters, rack layouts and project notes",
-    "Import Ekahau never deletes a drawn wall; the Excel export no longer fails on a stray character",
-    "A scale bar in feet reads the feet scale (1/8 inch = 1 foot is 1:96); a new wall shows in the RF heatmap at once"
+    "The PDF export and Print now write names and notes in any script (Cyrillic, Greek, Chinese, dashes, arrows) instead of dots",
+    "Preferences OK is one Undo step: one Undo brings back the names and the settings together",
+    "A project saved by a newer Eagleview keeps the settings an older one does not know",
+    "A project folder received from someone else can no longer run code through its cached 3D files",
+    "Access Point names write the level in two digits like their switch (B03, L08), and cabling one Access Point no longer renames another"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.39/Eagleview-Setup-7.39.exe",
-  "sha256": "04723441e1e874c5cd16a39046500b51aab2bfd6202c3ac2fa413e9dfc2f6420",
-  "sizeBytes": 158583019,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.40/Eagleview-Setup-7.40.exe",
+  "sha256": "9fb5b078ce88c8e590dd759083baa2151966d4cbe3aab23c00da6bbce15a301d",
+  "sizeBytes": 158605865,
   "mandatory": false
 }
