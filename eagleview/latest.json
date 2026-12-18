@@ -1,20 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.40",
+  "version": "7.41",
   "major": 7,
-  "minor": 40,
-  "counter": 740,
+  "minor": 41,
+  "counter": 741,
   "date": "18 December 2026",
   "notes": [
-    "The PDF export and Print now write names and notes in any script (Cyrillic, Greek, Chinese, dashes, arrows) instead of dots",
-    "Preferences OK is one Undo step: one Undo brings back the names and the settings together",
-    "A project saved by a newer Eagleview keeps the settings an older one does not know",
-    "A project folder received from someone else can no longer run code through its cached 3D files",
-    "Access Point names write the level in two digits like their switch (B03, L08), and cabling one Access Point no longer renames another"
+    "Auto AP Placement and Auto Cable All Access Points now ask how to connect the Access Points to the switch ports of their nearest rack: fill one switch then the next, or balance across the rack's switches",
+    "Auto AP Placement then cables the Access Points it placed"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.40/Eagleview-Setup-7.40.exe",
-  "sha256": "9fb5b078ce88c8e590dd759083baa2151966d4cbe3aab23c00da6bbce15a301d",
-  "sizeBytes": 158605865,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.41/Eagleview-Setup-7.41.exe",
+  "sha256": "ce0aaed661b47ab0d07c77c37fda3cd9776be3d20082b96f5a8f09a12b0d2cdb",
+  "sizeBytes": 158613370,
   "mandatory": false
 }
