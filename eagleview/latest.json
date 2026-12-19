@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.42",
+  "version": "7.43",
   "major": 7,
-  "minor": 42,
-  "counter": 742,
-  "date": "18 December 2026",
+  "minor": 43,
+  "counter": 743,
+  "date": "19 December 2026",
   "notes": [
-    "Auto Cable takes a cable through partition walls instead of going round every room by its doors: far shorter, more realistic routes inside buildings",
-    "A switch with no PoE standard set says so when it powers Access Points of Class 5 or above",
-    "The project context document now describes how objects are connected: racks on other sheets, PoE per switch, the connection rules",
-    "When no route is found near an Access Point, Auto Cable searches the whole sheet before giving up"
+    "Network topology: give each switch, router, firewall or controller its role (Core, Distribution, Access), mark a cable between switches as a Stack link, name its Port channel",
+    "The project context document now reads the topology: links inside a rack and between racks, stacks, port channels, each device's uplinks and how redundant they are",
+    "A cable between two switches in the same rack is a patch cord: no ceiling drops in its length",
+    "Uplink media: a switch can have copper uplinks (RJ45 1G to 10GBASE-T) or fiber cages; an Ethernet link takes a copper port, a fiber link a cage, and a cable on the wrong one is said",
+    "The project context document was audited and restructured: unknowns and problems up front, the rules in one section, items grouped by sheet; about a quarter smaller with nothing left out"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.42/Eagleview-Setup-7.42.exe",
-  "sha256": "9cfe465f7d2003c01c8ab37878b005699c279ce9ad8bb1754806aecded5d2fbc",
-  "sizeBytes": 158637060,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.43/Eagleview-Setup-7.43.exe",
+  "sha256": "e33840b90e68eb7db4fdfb4bc5ae82a0e6dfe1e4b3886272df792ab736cc5681",
+  "sizeBytes": 158658223,
   "mandatory": false
 }
