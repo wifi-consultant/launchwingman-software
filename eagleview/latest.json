@@ -1,20 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.43",
+  "version": "7.44",
   "major": 7,
-  "minor": 43,
-  "counter": 743,
-  "date": "19 December 2026",
+  "minor": 44,
+  "counter": 744,
+  "date": "20 December 2026",
   "notes": [
-    "Network topology: give each switch, router, firewall or controller its role (Core, Distribution, Access), mark a cable between switches as a Stack link, name its Port channel",
-    "The project context document now reads the topology: links inside a rack and between racks, stacks, port channels, each device's uplinks and how redundant they are",
-    "A cable between two switches in the same rack is a patch cord: no ceiling drops in its length",
-    "Uplink media: a switch can have copper uplinks (RJ45 1G to 10GBASE-T) or fiber cages; an Ethernet link takes a copper port, a fiber link a cage, and a cable on the wrong one is said",
-    "The project context document was audited and restructured: unknowns and problems up front, the rules in one section, items grouped by sheet; about a quarter smaller with nothing left out"
+    "The project context document gained a Capacity section (what each model offers, each rack's free units, ports and PoE, the project's totals) and each uplink's speed and oversubscription in the topology",
+    "Groundwork for asking Eagleview to act: place, move, rename, mount, cable, set a model, a role or fields, apply a rack layout, place Access Points, add a note, each checked against the project and one Undo step; a rack can be placed with its size (no chat window yet)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.43/Eagleview-Setup-7.43.exe",
-  "sha256": "e33840b90e68eb7db4fdfb4bc5ae82a0e6dfe1e4b3886272df792ab736cc5681",
-  "sizeBytes": 158658223,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.44/Eagleview-Setup-7.44.exe",
+  "sha256": "b214389c4fd5c212c87779e1274aa09b2ce14b676febb1ecb024ba42b01047d3",
+  "sizeBytes": 158801386,
   "mandatory": false
 }
