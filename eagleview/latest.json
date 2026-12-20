@@ -1,17 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.44",
+  "version": "7.45",
   "major": 7,
-  "minor": 44,
-  "counter": 744,
+  "minor": 45,
+  "counter": 745,
   "date": "20 December 2026",
   "notes": [
-    "The project context document gained a Capacity section (what each model offers, each rack's free units, ports and PoE, the project's totals) and each uplink's speed and oversubscription in the topology",
-    "Groundwork for asking Eagleview to act: place, move, rename, mount, cable, set a model, a role or fields, apply a rack layout, place Access Points, add a note, each checked against the project and one Undo step; a rack can be placed with its size (no chat window yet)"
+    "Fixed: closing an Access Point's window could end Eagleview with an \"Unhandled exception\" message",
+    "A switch, UPS or other device shown under its rack can be opened from its own row on every sheet the rack is on (hover card, right click > Edit)",
+    "The project context document now lists every object found on the drawings with its note, every room printed on them, the PDF layers, the wall types and the full data of each Object Library object",
+    "Groundwork for asking Eagleview to act: export the PDF (with layers on or off) and Excel reports, draw walls and areas, find, set the note of an object found, place objects at what was found, replace an object, relate objects (no chat window yet)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.44/Eagleview-Setup-7.44.exe",
-  "sha256": "b214389c4fd5c212c87779e1274aa09b2ce14b676febb1ecb024ba42b01047d3",
-  "sizeBytes": 158801386,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.45/Eagleview-Setup-7.45.exe",
+  "sha256": "4822e2e72ad1da196bce6293be0fb185bb6e03389279d55f0adc5dcc64b8b2bf",
+  "sizeBytes": 158805366,
   "mandatory": false
 }
