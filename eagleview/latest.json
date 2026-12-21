@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.45",
+  "version": "7.46",
   "major": 7,
-  "minor": 45,
-  "counter": 745,
-  "date": "20 December 2026",
+  "minor": 46,
+  "counter": 746,
+  "date": "21 December 2026",
   "notes": [
-    "Fixed: closing an Access Point's window could end Eagleview with an \"Unhandled exception\" message",
-    "A switch, UPS or other device shown under its rack can be opened from its own row on every sheet the rack is on (hover card, right click > Edit)",
-    "The project context document now lists every object found on the drawings with its note, every room printed on them, the PDF layers, the wall types and the full data of each Object Library object",
-    "Groundwork for asking Eagleview to act: export the PDF (with layers on or off) and Excel reports, draw walls and areas, find, set the note of an object found, place objects at what was found, replace an object, relate objects (no chat window yet)"
+    "Object Library > This project now works as an inventory: every placed object has a row with how many are placed (models, rack layouts, and objects with no roster entry), and the Ethernet, fiber and power cables are listed by type with their counts",
+    "Groundwork for asking Eagleview to act: it now measures the distance between two objects itself (also across floors), and knows each Access Point's and rack's indoor or outdoor class",
+    "Excel export: Network Role on the switch, router, firewall and controller tabs, Stack link and Port Channel on the cable tabs, and the Rack Layout on the racks tab"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.45/Eagleview-Setup-7.45.exe",
-  "sha256": "4822e2e72ad1da196bce6293be0fb185bb6e03389279d55f0adc5dcc64b8b2bf",
-  "sizeBytes": 158805366,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.46/Eagleview-Setup-7.46.exe",
+  "sha256": "546ea00c86b6731bfcbd07e750a66683988450e6a59c3b2ed425de5962d91012",
+  "sizeBytes": 158850179,
   "mandatory": false
 }
