@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.47",
+  "version": "7.48",
   "major": 7,
-  "minor": 47,
-  "counter": 747,
+  "minor": 48,
+  "counter": 748,
   "date": "21 December 2026",
   "notes": [
-    "Excel export: every cabled object shows the switch and the port it is connected to, also on each Network Rack's own tab",
-    "Excel export: the Access Points tab has each radio's transmit power, antenna and height",
-    "Each Network Rack's Excel tab and PDF page now show where the rack stands: the floor plan around it, 100 ft each way, with the rack's front and back drawing beside it in Excel"
+    "Object Library: the This project tab follows the project at once (a model removed from its roster leaves the list without moving the pointer onto it)",
+    "Excel export: on each Network Rack's own tab the rack's drawing is as tall as the location picture beside it",
+    "Share files: the progress bar moves steadily; closing the window while files are being sent now stops that send",
+    "Find and the Areas view: a room whose name is printed outside it with an arrow is outlined where the arrow points, never where the text sits; a yard with containers drawn on it is outlined as the whole yard"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.47/Eagleview-Setup-7.47.exe",
-  "sha256": "303f65ca8f33defb9df8c6fa672baa2f7a2530b6c506b5edf17ab7c090c07f56",
-  "sizeBytes": 158835723,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.48/Eagleview-Setup-7.48.exe",
+  "sha256": "38182e2fc44dfdc392413b79bfcaedaa7ad17432457023dc11efffa8aada3564",
+  "sizeBytes": 158818774,
   "mandatory": false
 }
