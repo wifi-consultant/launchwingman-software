@@ -1,19 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.48",
+  "version": "7.49",
   "major": 7,
-  "minor": 48,
-  "counter": 748,
-  "date": "21 December 2026",
+  "minor": 49,
+  "counter": 749,
+  "date": "22 December 2026",
   "notes": [
-    "Object Library: the This project tab follows the project at once (a model removed from its roster leaves the list without moving the pointer onto it)",
-    "Excel export: on each Network Rack's own tab the rack's drawing is as tall as the location picture beside it",
-    "Share files: the progress bar moves steadily; closing the window while files are being sent now stops that send",
-    "Find and the Areas view: a room whose name is printed outside it with an arrow is outlined where the arrow points, never where the text sits; a yard with containers drawn on it is outlined as the whole yard"
+    "Rack power: a model's Power Draw (W) is set once in the Switch, Router, Firewall, Controller and UPS Rosters and fills every device of that model, so each rack's circuits show its real load",
+    "Network roles: Collapsed core joins Core, Distribution and Access, and a network device has a second field, Fabric role (SD-Access): border, intermediate, edge, extended node and the rest as Cisco names them; the topology reads up and down from them",
+    "Rack power: a device with no Power Draw entered is counted by its power supplies' rating on each circuit (an upper bound, and said so), so a rack no longer reads \"not set\" when its devices have their supplies filled in",
+    "Rack power: Circuit A is shown in red and Circuit B in blue; a mounted device with no power supply connected says \"not connected\"",
+    "Switch names: the convention name now carries the model's series and the port count (a C9350 with 48 ports is FEN9348, with 24 ports FEN9324)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.48/Eagleview-Setup-7.48.exe",
-  "sha256": "38182e2fc44dfdc392413b79bfcaedaa7ad17432457023dc11efffa8aada3564",
-  "sizeBytes": 158818774,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.49/Eagleview-Setup-7.49.exe",
+  "sha256": "35ccdee886534e30b12cf59a3c794760eb6a28ba03b70d0dfedb800ce6338b87",
+  "sizeBytes": 158883510,
   "mandatory": false
 }
