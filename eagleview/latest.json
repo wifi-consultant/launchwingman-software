@@ -1,16 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.50",
+  "version": "7.51",
   "major": 7,
-  "minor": 50,
-  "counter": 750,
+  "minor": 51,
+  "counter": 751,
   "date": "22 December 2026",
   "notes": [
-    "SD-Access: the project's fabric is checked against Cisco's design rules (an extended node's upstream, a border and a control plane node in the site, pairs, single-homed edge nodes); the result is part of what the project reading knows"
+    "Detailed Rack: the text lines under the power totals are gone; the circuit columns and the totals stay",
+    "Network Rack window: the default-rating hint and the Power load lines are gone; the Circuit A and Circuit B rows stay",
+    "The status line no longer carries the rack's power figures after a change"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.50/Eagleview-Setup-7.50.exe",
-  "sha256": "dff93f479a74142c1492751b7aedc74a44cc2f73a49fc716fbdca5aa98b8b9fb",
-  "sizeBytes": 158864549,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.51/Eagleview-Setup-7.51.exe",
+  "sha256": "abdde964802e080d98d1739b0e25ac896116a217607537df6af0679164eda654",
+  "sizeBytes": 158896882,
   "mandatory": false
 }
