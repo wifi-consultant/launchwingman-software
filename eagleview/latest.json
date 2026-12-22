@@ -1,18 +1,22 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.51",
+  "version": "7.56",
   "major": 7,
-  "minor": 51,
-  "counter": 751,
+  "minor": 56,
+  "counter": 756,
   "date": "22 December 2026",
   "notes": [
-    "Detailed Rack: the text lines under the power totals are gone; the circuit columns and the totals stay",
-    "Network Rack window: the default-rating hint and the Power load lines are gone; the Circuit A and Circuit B rows stay",
-    "The status line no longer carries the rack's power figures after a change"
+    "A request to the project reader about an unchanged project costs far less: the project is no longer sent as new each time",
+    "A request made while the drawings are still being read waits until they are read",
+    "New object: PDU (rack power distribution unit), vertical or horizontal, with its brand, model, breaker banks and numbered outlets, a PDU Roster and its own Excel tab",
+    "In a rack's drawing every free unit says Empty Slot",
+    "The Excel workbook and the PDF say each PDU's state and list what is over its rating or not redundant",
+    "A PDU mounts in a rack: a horizontal one at a unit, a vertical one at the rack's side with no units; each power supply can be plugged into a numbered outlet, and the rack shows the load per PDU and per breaker bank",
+    "A rack layout keeps the PDUs at the rack's side and which PDU or UPS outlet each power supply is plugged into; a rack's stack on the plan shows its side PDUs"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.51/Eagleview-Setup-7.51.exe",
-  "sha256": "abdde964802e080d98d1739b0e25ac896116a217607537df6af0679164eda654",
-  "sizeBytes": 158896882,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.56/Eagleview-Setup-7.56.exe",
+  "sha256": "0ff25ffe9a2928496ef11cab5205fe3aa2ded58c5f5193de8252588689584d76",
+  "sizeBytes": 158926885,
   "mandatory": false
 }
