@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.58",
+  "version": "7.59",
   "major": 7,
-  "minor": 58,
-  "counter": 758,
+  "minor": 59,
+  "counter": 759,
   "date": "23 December 2026",
   "notes": [
-    "A UPS can carry external battery cabinets: set how many, and each takes its place in the rack beside its UPS; the runtime shown is the one for that number of cabinets"
+    "In a rack's drawing a horizontal PDU and a UPS show their outlets, busy or free, like switch ports"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.58/Eagleview-Setup-7.58.exe",
-  "sha256": "10eaf481a2900e652628795358e0f631baf95202540b1c483467bff344273f00",
-  "sizeBytes": 159014869,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.59/Eagleview-Setup-7.59.exe",
+  "sha256": "8b5e5f3373a35a4098ca9de6fe8f8dfc7610d292a275afc4aef3eb4b2e96e321",
+  "sizeBytes": 158956459,
   "mandatory": false
 }
