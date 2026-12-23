@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.61",
+  "version": "7.62",
   "major": 7,
-  "minor": 61,
-  "counter": 761,
+  "minor": 62,
+  "counter": 762,
   "date": "23 December 2026",
   "notes": [
-    "Power outlets and sockets are green when in use and black when free, on PDUs, UPSs and the back of each device",
-    "The circuit cards no longer use red for Circuit A: the bar is green and turns red only when the circuit is over its limit"
+    "The project reader can set a device's power draw, a rack's circuit ratings, and what a UPS feeds"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.61/Eagleview-Setup-7.61.exe",
-  "sha256": "2a935755afe79691032db20243e6a1ff51447cc2a9510ae86ea088e637dbe058",
-  "sizeBytes": 159023694,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.62/Eagleview-Setup-7.62.exe",
+  "sha256": "15e0638448639377b1b4dac9d7fd6c96acf2d3e0659facb9e30924b26a4accd7",
+  "sizeBytes": 158995690,
   "mandatory": false
 }
