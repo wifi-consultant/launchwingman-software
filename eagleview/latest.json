@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.62",
+  "version": "7.63",
   "major": 7,
-  "minor": 62,
-  "counter": 762,
+  "minor": 63,
+  "counter": 763,
   "date": "23 December 2026",
   "notes": [
-    "The project reader can set a device's power draw, a rack's circuit ratings, and what a UPS feeds"
+    "One request can now place a device and keep working with it (a rack's PDUs placed and plugged in together)",
+    "The circuit cards in the rack windows are shorter: the three text lines under the meter are gone"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.62/Eagleview-Setup-7.62.exe",
-  "sha256": "15e0638448639377b1b4dac9d7fd6c96acf2d3e0659facb9e30924b26a4accd7",
-  "sizeBytes": 158995690,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.63/Eagleview-Setup-7.63.exe",
+  "sha256": "ceeb81997735021f3a84c84a92277c72051fbf5e9cd98e45820e526f8f200183",
+  "sizeBytes": 159014421,
   "mandatory": false
 }
