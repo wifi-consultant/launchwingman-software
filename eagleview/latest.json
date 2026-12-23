@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.59",
+  "version": "7.60",
   "major": 7,
-  "minor": 59,
-  "counter": 759,
+  "minor": 60,
+  "counter": 760,
   "date": "23 December 2026",
   "notes": [
-    "In a rack's drawing a horizontal PDU and a UPS show their outlets, busy or free, like switch ports"
+    "A rack's power totals are now one card per circuit: the state in words with an icon, the load against the usable watts on a meter, and what the circuit feeds"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.59/Eagleview-Setup-7.59.exe",
-  "sha256": "8b5e5f3373a35a4098ca9de6fe8f8dfc7610d292a275afc4aef3eb4b2e96e321",
-  "sizeBytes": 158956459,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.60/Eagleview-Setup-7.60.exe",
+  "sha256": "73d75cd5f68380387dd7b7de19ea170cdcbf5d4118f4a7b9a2dab1988708e733",
+  "sizeBytes": 158999514,
   "mandatory": false
 }
