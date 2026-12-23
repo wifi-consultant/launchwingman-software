@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.60",
+  "version": "7.61",
   "major": 7,
-  "minor": 60,
-  "counter": 760,
+  "minor": 61,
+  "counter": 761,
   "date": "23 December 2026",
   "notes": [
-    "A rack's power totals are now one card per circuit: the state in words with an icon, the load against the usable watts on a meter, and what the circuit feeds"
+    "Power outlets and sockets are green when in use and black when free, on PDUs, UPSs and the back of each device",
+    "The circuit cards no longer use red for Circuit A: the bar is green and turns red only when the circuit is over its limit"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.60/Eagleview-Setup-7.60.exe",
-  "sha256": "73d75cd5f68380387dd7b7de19ea170cdcbf5d4118f4a7b9a2dab1988708e733",
-  "sizeBytes": 158999514,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.61/Eagleview-Setup-7.61.exe",
+  "sha256": "2a935755afe79691032db20243e6a1ff51447cc2a9510ae86ea088e637dbe058",
+  "sizeBytes": 159023694,
   "mandatory": false
 }
