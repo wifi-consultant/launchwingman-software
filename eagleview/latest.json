@@ -1,17 +1,21 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.63",
+  "version": "7.64",
   "major": 7,
-  "minor": 63,
-  "counter": 763,
-  "date": "23 December 2026",
+  "minor": 64,
+  "counter": 764,
+  "date": "24 December 2026",
   "notes": [
-    "One request can now place a device and keep working with it (a rack's PDUs placed and plugged in together)",
-    "The circuit cards in the rack windows are shorter: the three text lines under the meter are gone"
+    "New: View Detailed Rack Power Layout (a rack's right click, or the Power Layout button in the Detailed Rack) draws how the rack is powered, cord by cord, with a list of every connection",
+    "Rack power: a switch's load is now its own Power Draw plus the PoE it delivers to the objects cabled to it (enter the Power Draw without PoE)",
+    "Detailed Rack: every power connection looks the same on all objects (green in use, black free) and shows the outlet it is plugged into",
+    "Excel and PDF: each PDU and UPS now lists what its input and every outlet is connected to",
+    "Excel: each rack's tab now carries the rack's power wiring picture",
+    "PDF: new Rack Power layer with each rack's power wiring picture and its connections"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.63/Eagleview-Setup-7.63.exe",
-  "sha256": "ceeb81997735021f3a84c84a92277c72051fbf5e9cd98e45820e526f8f200183",
-  "sizeBytes": 159014421,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.64/Eagleview-Setup-7.64.exe",
+  "sha256": "90abf59a8c460a23967ae12672602aa77b4e5842e0d64083c758faa55793c5ff",
+  "sizeBytes": 159060150,
   "mandatory": false
 }
