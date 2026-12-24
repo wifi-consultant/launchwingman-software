@@ -1,21 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.64",
+  "version": "7.65",
   "major": 7,
-  "minor": 64,
-  "counter": 764,
+  "minor": 65,
+  "counter": 765,
   "date": "24 December 2026",
   "notes": [
-    "New: View Detailed Rack Power Layout (a rack's right click, or the Power Layout button in the Detailed Rack) draws how the rack is powered, cord by cord, with a list of every connection",
-    "Rack power: a switch's load is now its own Power Draw plus the PoE it delivers to the objects cabled to it (enter the Power Draw without PoE)",
-    "Detailed Rack: every power connection looks the same on all objects (green in use, black free) and shows the outlet it is plugged into",
-    "Excel and PDF: each PDU and UPS now lists what its input and every outlet is connected to",
-    "Excel: each rack's tab now carries the rack's power wiring picture",
-    "PDF: new Rack Power layer with each rack's power wiring picture and its connections"
+    "Circuit cards now show two figures: the load now and the maximum if every power supply ran at its rating",
+    "The 80 % continuous load limit is now a setting: for the project in Preferences, and per circuit in the Network Rack window",
+    "Clearer wording on the cards: \"continuous limit\" with the percentage of the breaker it comes from",
+    "The power layout draws the rack like the Detailed Rack: cabinet, rails, unit numbers and every item in its colour"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.64/Eagleview-Setup-7.64.exe",
-  "sha256": "90abf59a8c460a23967ae12672602aa77b4e5842e0d64083c758faa55793c5ff",
-  "sizeBytes": 159060150,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.65/Eagleview-Setup-7.65.exe",
+  "sha256": "fedf7a22787fd9daca19e81a0bd857ab8ed3d4a7a6865af0819fd13a27beac61",
+  "sizeBytes": 158994867,
   "mandatory": false
 }
