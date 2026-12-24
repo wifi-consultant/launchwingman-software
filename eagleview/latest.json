@@ -1,18 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.66",
+  "version": "7.67",
   "major": 7,
-  "minor": 66,
-  "counter": 766,
+  "minor": 67,
+  "counter": 767,
   "date": "24 December 2026",
   "notes": [
-    "The power layout window now changes the wiring: click a power input, a cord or an outlet and choose where it is plugged in",
-    "A circuit's continuous limit is the lowest of the breaker, the plug of the UPS or PDU on it and the PDU's own rating",
-    "A device with no Power Draw now counts at one power supply's rating, not at the sum of its supplies"
+    "The power layout now shows how the power is distributed: each circuit as a path through its UPS and PDUs to the devices, with icons and the watts on it"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.66/Eagleview-Setup-7.66.exe",
-  "sha256": "be36adab6dee89c217b4c5d6e6d531f2ff3daf3a9f883ebe0bc50bcbcbc21f8f",
-  "sizeBytes": 159091174,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.67/Eagleview-Setup-7.67.exe",
+  "sha256": "2e47c22aa1718e416f7f86c0f334aa4870f553e973250844cfff663abf63f708",
+  "sizeBytes": 159107035,
   "mandatory": false
 }
