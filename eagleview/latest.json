@@ -1,19 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.65",
+  "version": "7.66",
   "major": 7,
-  "minor": 65,
-  "counter": 765,
+  "minor": 66,
+  "counter": 766,
   "date": "24 December 2026",
   "notes": [
-    "Circuit cards now show two figures: the load now and the maximum if every power supply ran at its rating",
-    "The 80 % continuous load limit is now a setting: for the project in Preferences, and per circuit in the Network Rack window",
-    "Clearer wording on the cards: \"continuous limit\" with the percentage of the breaker it comes from",
-    "The power layout draws the rack like the Detailed Rack: cabinet, rails, unit numbers and every item in its colour"
+    "The power layout window now changes the wiring: click a power input, a cord or an outlet and choose where it is plugged in",
+    "A circuit's continuous limit is the lowest of the breaker, the plug of the UPS or PDU on it and the PDU's own rating",
+    "A device with no Power Draw now counts at one power supply's rating, not at the sum of its supplies"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.65/Eagleview-Setup-7.65.exe",
-  "sha256": "fedf7a22787fd9daca19e81a0bd857ab8ed3d4a7a6865af0819fd13a27beac61",
-  "sizeBytes": 158994867,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.66/Eagleview-Setup-7.66.exe",
+  "sha256": "be36adab6dee89c217b4c5d6e6d531f2ff3daf3a9f883ebe0bc50bcbcbc21f8f",
+  "sizeBytes": 159091174,
   "mandatory": false
 }
