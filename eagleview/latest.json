@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.71",
+  "version": "7.72",
   "major": 7,
-  "minor": 71,
-  "counter": 771,
+  "minor": 72,
+  "counter": 772,
   "date": "25 December 2026",
   "notes": [
-    "A switch's access ports can be SFP cages (Port Type on the switch and its roster model): a 24 or 48 cage switch takes transceivers in every port",
-    "Faceplates show the cages that hold a transceiver",
-    "Eagleview (beta) can install and remove transceivers, move a cable to another port, and set Power Inlet, Port Type and a transceiver's fields"
+    "A transceiver can state its Standard (10GBASE-SR ...); a fiber cable with no optic takes its reach from the transceivers at its ends",
+    "The cable window names the transceiver at each end and says what does not fit (copper on fiber, two standards on one cable)",
+    "Rack Switch Ports: drop a connection on a port in use and the two change places"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.71/Eagleview-Setup-7.71.exe",
-  "sha256": "e8f0ad300063d7c49432cbcf2aa36e7149f88a4f3bb9d052f87622fc84c8a364",
-  "sizeBytes": 159090530,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.72/Eagleview-Setup-7.72.exe",
+  "sha256": "a806af29ea667fcac99e0a0ddcf53dcd9d5b4e07fc19ec9e4e755b1eabb9e20b",
+  "sizeBytes": 159111101,
   "mandatory": false
 }
