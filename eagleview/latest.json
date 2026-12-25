@@ -1,18 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.68",
+  "version": "7.69",
   "major": 7,
-  "minor": 68,
-  "counter": 768,
-  "date": "24 December 2026",
+  "minor": 69,
+  "counter": 769,
+  "date": "25 December 2026",
   "notes": [
-    "New object: Transceiver (SFP, SFP+, QSFP, GBIC ...) with brand, model, type, media, speed and Power Draw (1.2 W by default), its own icon, roster, Excel tab and PDF layers",
-    "Transceivers are installed in a device's cages (right click the device > Transceivers...): the device shows their count, and their watts add to its load",
-    "Power Inlet (Rear / Front) on switch, router, firewall and controller models; the power layout marks front-powered devices"
+    "Power layout: drag a power input to another outlet or circuit to rewire it; the places it may go light up (or click it, then click where it goes)",
+    "Power layout: the lines of text under the power-flow icons are removed; a circuit over its limit still says so"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.68/Eagleview-Setup-7.68.exe",
-  "sha256": "c885bb1f1523f23b875d6a8bab0135c241b7afec6b2defe052d3bece885b8f16",
-  "sizeBytes": 159062058,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.69/Eagleview-Setup-7.69.exe",
+  "sha256": "c6a646a8b045f1a8032814db3f1005c1475f2648fc1c882b2c2a1d2e5809ac48",
+  "sizeBytes": 159092488,
   "mandatory": false
 }
