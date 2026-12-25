@@ -1,19 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.75",
+  "version": "7.77",
   "major": 7,
-  "minor": 75,
-  "counter": 775,
+  "minor": 77,
+  "counter": 777,
   "date": "25 December 2026",
   "notes": [
-    "Excel and PDF: the rack power wiring picture also stands at the top of each rack's tab and, with the Rack Power layer, on its information page",
-    "Ask-side actions: a transceiver can be moved to another cage; a fiber cable takes the cage that already holds a transceiver",
-    "A project opens with Do Not Display All Labels and Do Not Display All Names ticked",
-    "Building panel: the head keeps only the Stacked View (3D) button"
+    "Actions: fields of an area and of a cable can be set, an Access Point's radios too, and the Auto Channel Planner can be run"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.75/Eagleview-Setup-7.75.exe",
-  "sha256": "37935526643f69247f91a55f3359b3756c9334e9f481036b52146d62b430888e",
-  "sizeBytes": 159144021,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.77/Eagleview-Setup-7.77.exe",
+  "sha256": "ad811a1fc730dd2d2478bd054a4c98f16650e63c66de88314f9176ff9ca329db",
+  "sizeBytes": 159198368,
   "mandatory": false
 }
