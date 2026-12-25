@@ -1,16 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.70",
+  "version": "7.71",
   "major": 7,
-  "minor": 70,
-  "counter": 770,
+  "minor": 71,
+  "counter": 771,
   "date": "25 December 2026",
   "notes": [
-    "New window: Rack Switch Ports (a rack's right click, or the Switch Ports button in the Detailed Rack) shows the rack's switches at full size; drag a connection from one port to a free port, on the same switch or another one"
+    "A switch's access ports can be SFP cages (Port Type on the switch and its roster model): a 24 or 48 cage switch takes transceivers in every port",
+    "Faceplates show the cages that hold a transceiver",
+    "Eagleview (beta) can install and remove transceivers, move a cable to another port, and set Power Inlet, Port Type and a transceiver's fields"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.70/Eagleview-Setup-7.70.exe",
-  "sha256": "609a2c89a06ea3820a8e7f00dfab45c9cce6ddc856a96e5aa69f12a75b6b0d87",
-  "sizeBytes": 159125376,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.71/Eagleview-Setup-7.71.exe",
+  "sha256": "e8f0ad300063d7c49432cbcf2aa36e7149f88a4f3bb9d052f87622fc84c8a364",
+  "sizeBytes": 159090530,
   "mandatory": false
 }
