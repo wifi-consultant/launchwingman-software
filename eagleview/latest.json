@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.74",
+  "version": "7.75",
   "major": 7,
-  "minor": 74,
-  "counter": 774,
+  "minor": 75,
+  "counter": 775,
   "date": "25 December 2026",
   "notes": [
-    "Rack Switch Ports: Also show rack opens a second rack of the sheet; drag a connection to a switch there and its cable is routed again to that rack (one Undo step)",
-    "Rack drawings: the Circuit A / B columns draw one cell per mounted object (a 2U UPS is one cell, not two)",
-    "A rack's right click: View Detailed Rack Device Layout and View Detailed Rack Switch Ports Layout (renamed)"
+    "Excel and PDF: the rack power wiring picture also stands at the top of each rack's tab and, with the Rack Power layer, on its information page",
+    "Ask-side actions: a transceiver can be moved to another cage; a fiber cable takes the cage that already holds a transceiver",
+    "A project opens with Do Not Display All Labels and Do Not Display All Names ticked",
+    "Building panel: the head keeps only the Stacked View (3D) button"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.74/Eagleview-Setup-7.74.exe",
-  "sha256": "5cc2e3a581180e4f1e526d548a09dd40d4abf764abdb21e785355e8628805f35",
-  "sizeBytes": 159167706,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.75/Eagleview-Setup-7.75.exe",
+  "sha256": "37935526643f69247f91a55f3359b3756c9334e9f481036b52146d62b430888e",
+  "sizeBytes": 159144021,
   "mandatory": false
 }
