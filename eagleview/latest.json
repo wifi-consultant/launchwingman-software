@@ -1,17 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.69",
+  "version": "7.70",
   "major": 7,
-  "minor": 69,
-  "counter": 769,
+  "minor": 70,
+  "counter": 770,
   "date": "25 December 2026",
   "notes": [
-    "Power layout: drag a power input to another outlet or circuit to rewire it; the places it may go light up (or click it, then click where it goes)",
-    "Power layout: the lines of text under the power-flow icons are removed; a circuit over its limit still says so"
+    "New window: Rack Switch Ports (a rack's right click, or the Switch Ports button in the Detailed Rack) shows the rack's switches at full size; drag a connection from one port to a free port, on the same switch or another one"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.69/Eagleview-Setup-7.69.exe",
-  "sha256": "c6a646a8b045f1a8032814db3f1005c1475f2648fc1c882b2c2a1d2e5809ac48",
-  "sizeBytes": 159092488,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.70/Eagleview-Setup-7.70.exe",
+  "sha256": "609a2c89a06ea3820a8e7f00dfab45c9cce6ddc856a96e5aa69f12a75b6b0d87",
+  "sizeBytes": 159125376,
   "mandatory": false
 }
