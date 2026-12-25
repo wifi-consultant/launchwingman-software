@@ -1,20 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.73",
+  "version": "7.74",
   "major": 7,
-  "minor": 73,
-  "counter": 773,
+  "minor": 74,
+  "counter": 774,
   "date": "25 December 2026",
   "notes": [
-    "Rack Switch Ports: with a connection picked, the line under the pointer says what the port would not give it (no PoE, PoE budget passed, a slower port) before you drop it",
-    "A changed Transceiver Prefix also renames the transceivers installed in devices",
-    "Fixed: opening several floor-plan files together could, rarely, give the floors a wrong level",
-    "Fixed: in Rack Switch Ports, moving a connection to another switch did nothing when its cable was drawn to the first switch instead of the rack",
-    "A transceiver now goes with its cable: move a fiber connection to another cage and its SFP moves with it (two connections that change places exchange theirs)"
+    "Rack Switch Ports: Also show rack opens a second rack of the sheet; drag a connection to a switch there and its cable is routed again to that rack (one Undo step)",
+    "Rack drawings: the Circuit A / B columns draw one cell per mounted object (a 2U UPS is one cell, not two)",
+    "A rack's right click: View Detailed Rack Device Layout and View Detailed Rack Switch Ports Layout (renamed)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.73/Eagleview-Setup-7.73.exe",
-  "sha256": "be42e1440bbb088c4f8c421571053e76d16b979429fddfb9a99fab84fcb3c234",
-  "sizeBytes": 159130624,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.74/Eagleview-Setup-7.74.exe",
+  "sha256": "5cc2e3a581180e4f1e526d548a09dd40d4abf764abdb21e785355e8628805f35",
+  "sizeBytes": 159167706,
   "mandatory": false
 }
