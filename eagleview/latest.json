@@ -1,18 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.72",
+  "version": "7.73",
   "major": 7,
-  "minor": 72,
-  "counter": 772,
+  "minor": 73,
+  "counter": 773,
   "date": "25 December 2026",
   "notes": [
-    "A transceiver can state its Standard (10GBASE-SR ...); a fiber cable with no optic takes its reach from the transceivers at its ends",
-    "The cable window names the transceiver at each end and says what does not fit (copper on fiber, two standards on one cable)",
-    "Rack Switch Ports: drop a connection on a port in use and the two change places"
+    "Rack Switch Ports: with a connection picked, the line under the pointer says what the port would not give it (no PoE, PoE budget passed, a slower port) before you drop it",
+    "A changed Transceiver Prefix also renames the transceivers installed in devices",
+    "Fixed: opening several floor-plan files together could, rarely, give the floors a wrong level",
+    "Fixed: in Rack Switch Ports, moving a connection to another switch did nothing when its cable was drawn to the first switch instead of the rack",
+    "A transceiver now goes with its cable: move a fiber connection to another cage and its SFP moves with it (two connections that change places exchange theirs)"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.72/Eagleview-Setup-7.72.exe",
-  "sha256": "a806af29ea667fcac99e0a0ddcf53dcd9d5b4e07fc19ec9e4e755b1eabb9e20b",
-  "sizeBytes": 159111101,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.73/Eagleview-Setup-7.73.exe",
+  "sha256": "be42e1440bbb088c4f8c421571053e76d16b979429fddfb9a99fab84fcb3c234",
+  "sizeBytes": 159130624,
   "mandatory": false
 }
