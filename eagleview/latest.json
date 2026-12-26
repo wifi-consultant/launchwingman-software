@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.77",
+  "version": "7.79",
   "major": 7,
-  "minor": 77,
-  "counter": 777,
-  "date": "25 December 2026",
+  "minor": 79,
+  "counter": 779,
+  "date": "26 December 2026",
   "notes": [
-    "Actions: fields of an area and of a cable can be set, an Access Point's radios too, and the Auto Channel Planner can be run"
+    "Actions: plain rack items (patch panels, cable managers, shelves) can be added to a rack and removed"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.77/Eagleview-Setup-7.77.exe",
-  "sha256": "ad811a1fc730dd2d2478bd054a4c98f16650e63c66de88314f9176ff9ca329db",
-  "sizeBytes": 159198368,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.79/Eagleview-Setup-7.79.exe",
+  "sha256": "046bb669189560b8fdcf97300fefb5e8ed3601ce3b47d9d6105136f40f7908a6",
+  "sizeBytes": 159171005,
   "mandatory": false
 }
