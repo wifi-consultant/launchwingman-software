@@ -1,16 +1,16 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "7.79",
+  "version": "7.83",
   "major": 7,
-  "minor": 79,
-  "counter": 779,
+  "minor": 83,
+  "counter": 783,
   "date": "26 December 2026",
   "notes": [
-    "Actions: plain rack items (patch panels, cable managers, shelves) can be added to a rack and removed"
+    "Actions: the project's preferences (country, length unit, Auto Naming, power limit, name prefixes) can be set"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.79/Eagleview-Setup-7.79.exe",
-  "sha256": "046bb669189560b8fdcf97300fefb5e8ed3601ce3b47d9d6105136f40f7908a6",
-  "sizeBytes": 159171005,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v7.83/Eagleview-Setup-7.83.exe",
+  "sha256": "275f3e508732367ce263b60be73bcabd30e4281952ae5e70bc53cb8ef5c8e7e7",
+  "sizeBytes": 159201805,
   "mandatory": false
 }
