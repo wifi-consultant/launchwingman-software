@@ -1,18 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.00",
+  "version": "8.01",
   "major": 8,
-  "minor": 0,
-  "counter": 800,
+  "minor": 1,
+  "counter": 801,
   "date": "27 December 2026",
   "notes": [
-    "Actions: a drawn wall and a drawn line can be changed",
-    "Actions: a rack layout can be edited",
-    "Actions: a Power Cable or a cable across levels can be drawn along given points"
+    "Actions: a cable a plan draws can be changed by the plan's later steps",
+    "Actions: a cable can be drawn through a detected stair",
+    "Actions: a Line Label can be added to and removed from a drawn line",
+    "Fixes in the rack layout edit and in undoing a run's own steps"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.00/Eagleview-Setup-8.00.exe",
-  "sha256": "0e720af97c82c9b9af654329ebf067542d64c823fa4bd1c3ce91860eaf112858",
-  "sizeBytes": 159295742,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.01/Eagleview-Setup-8.01.exe",
+  "sha256": "45f673991539e47c8b219d4e1f2e2a6c638b02ceec8e424613aa33b9b366a147",
+  "sizeBytes": 159333297,
   "mandatory": false
 }
