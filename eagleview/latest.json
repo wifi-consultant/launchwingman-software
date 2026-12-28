@@ -1,30 +1,17 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.06",
+  "version": "8.07",
   "major": 8,
-  "minor": 6,
-  "counter": 806,
+  "minor": 7,
+  "counter": 807,
   "date": "28 December 2026",
   "notes": [
-    "New object: Patch Panel, fiber or copper, with known models, ports and its own roster",
-    "Trunks between patch panels, and a link through panels read as one link",
-    "Auto Cable can connect through the rack's copper patch panel (Preferences > Switch ports for Auto Cable)",
-    "Actions: racks can be connected through their patch panels; ports of a new cable are known inside a request",
-    "PDF cable tags now show each cable's own link limit",
-    "Cables cross between sheets of one level without a riser, and keep off stands and voids the drawing shows",
-    "Each routed fiber length says what it rests on (walls read, open ground, vertical run, walls crossed)",
-    "Fiber rule for a project: which fiber type and transceiver by a link's length (set through the reader)",
-    "Cisco's extended-reach 25G module (SFP-10/25G-CSR-S) is known, with the maker's reach",
-    "New switch field: Uplink module, with known Cisco modules that set the uplink ports",
-    "A patch cord made by Auto Cable follows its cable when moved or deleted by hand",
-    "Auto Cable prefers a rack that can connect through its patch panel when the project's rule asks for it",
-    "Loss budgets added for 25GBASE-SR and three long-reach optics; clearer loss wording",
-    "Patch cords inside a rack no longer clutter the plan, PDF and JPEG; full catalogue model names",
-    "Connect Racks explains exactly why a link cannot be planned, and runs faster"
+    "The Object Library counts transceivers installed in switches for each transceiver model",
+    "A transceiver model's Standard given without its maker's name is matched to the known optic, and an unknown Standard is said"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.06/Eagleview-Setup-8.06.exe",
-  "sha256": "8a5c6c614f13eeeeed2003e23d3cd11ff41816cbcc2fc2cbda7b56133bc244cf",
-  "sizeBytes": 161001259,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.07/Eagleview-Setup-8.07.exe",
+  "sha256": "b3c852885773ab06f08b01a6f8a440ceb494da2eba75fa6b411c1740bd0f714b",
+  "sizeBytes": 161023970,
   "mandatory": false
 }
