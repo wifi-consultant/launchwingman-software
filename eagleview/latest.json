@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.01",
+  "version": "8.04",
   "major": 8,
-  "minor": 1,
-  "counter": 801,
-  "date": "27 December 2026",
+  "minor": 4,
+  "counter": 804,
+  "date": "28 December 2026",
   "notes": [
-    "Actions: a cable a plan draws can be changed by the plan's later steps",
-    "Actions: a cable can be drawn through a detected stair",
-    "Actions: a Line Label can be added to and removed from a drawn line",
-    "Fixes in the rack layout edit and in undoing a run's own steps"
+    "Fiber links: connectors, fibre count and loss budget on fiber cables and transceivers",
+    "Auto > Check Fiber Links lists every fiber link that does not fit, with the fix that fits",
+    "A question when a fiber connection is made that does not fit",
+    "Actions: every rack can be connected to the main switches by fiber links in one request"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.01/Eagleview-Setup-8.01.exe",
-  "sha256": "45f673991539e47c8b219d4e1f2e2a6c638b02ceec8e424613aa33b9b366a147",
-  "sizeBytes": 159333297,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.04/Eagleview-Setup-8.04.exe",
+  "sha256": "89b2518e16d679639285f309ccf83f3387e92faca7ff4a7c7b344cedd2cf9475",
+  "sizeBytes": 159555145,
   "mandatory": false
 }
