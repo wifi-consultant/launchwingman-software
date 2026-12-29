@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.08",
+  "version": "8.09",
   "major": 8,
-  "minor": 8,
-  "counter": 808,
+  "minor": 9,
+  "counter": 809,
   "date": "29 December 2026",
   "notes": [
-    "A project file changed on disk by another program is reloaded by itself; with unsaved changes, Save asks which to keep",
-    "Stack switches in one step: right click a switch in the Detailed Rack, or ask for it; member numbers and stacking cables are set",
-    "FEC on a fiber link: the mode a length needs is planned and shown; a fiber rule step may state it",
-    "Fiber ports are framed in the fiber cable's colour in Rack Switch Ports",
-    "Transceivers installed in devices count and list as placed objects (Detailed View, totals, PDF cover)",
-    "Name prefix by fabric role and switch numbering across the racks of a TER; a switch can be stated as not part of the fabric",
-    "A field changed on every switch of a model updates the model, with no leftover roster entries; Port Type not stated is said",
-    "Requests reuse the project document between them, which lowers their cost"
+    "Rack Switch Ports lists every port's connection beside the faceplates; click a port or a row to see the other",
+    "A switch stack is stored on its members with no drawn cable; the stacking cables it needs are counted on the Excel Stacks tab",
+    "Port names as the device writes them: uplinks that continue the port numbers (Hu1/0/49), a name prefix by port (Fif1/1/1)",
+    "Routers, firewalls and controllers take the ports real devices carry (a router up to 64), with QSFP28 or QSFP-DD cages",
+    "A router, firewall or controller model in use can be changed when no cable or transceiver would lose its port",
+    "Connect stated ports also inside one rack, as a cord between the two devices with its transceivers",
+    "The project's fiber rule governs the links its transceiver can serve; other links are chosen beside it, on the rule's fiber type",
+    "A way between sheets is searched again after the unread sheets' walls are read, before a link is said to have no way"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.08/Eagleview-Setup-8.08.exe",
-  "sha256": "8d519ce9afcd3ee3c9b03a38e361e56c010084bf1a0e2073fc488f2fd93c2ecf",
-  "sizeBytes": 161187416,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.09/Eagleview-Setup-8.09.exe",
+  "sha256": "712bb025d0656d6e24d5acfda10e4e3f22b77b526ac8ed862a7c7ce6fa65ffb7",
+  "sizeBytes": 161223543,
   "mandatory": false
 }
