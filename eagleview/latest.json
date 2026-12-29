@@ -1,25 +1,18 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.10",
+  "version": "8.11",
   "major": 8,
-  "minor": 10,
-  "counter": 810,
+  "minor": 11,
+  "counter": 811,
   "date": "29 December 2026",
   "notes": [
-    "Controllers take their real front panel: up to five port groups, a port named as typed (GigabitEthernet0), two-row and stacked groups",
-    "Eagleview reads a model's facts on its maker's own pages (Cisco) and fills the roster fields the maker states, each with its page",
-    "The project reading receives the whole project, up to 1,200,000 characters",
-    "Rack Switch Ports: a click only shows a port's connection; a drag moves or swaps it",
-    "Untouched PDU and Access Point windows no longer mark the project as changed, so a project changed on disk reloads",
-    "The Rack Switch Ports window keeps its size when a long port message shows",
-    "A StackWise Virtual pair is stored as one virtual stack across two racks, its links drawn as stack-link cables between them",
-    "A further cable between two devices already joined can be asked for (again = yes)",
-    "Every plan sheet's walls are read once in the background and kept, so a cable between levels finds its way at once",
-    "Cross-page registration links pages whose labels alone disagreed, when the building frame confirms them"
+    "Topology As-Built: the network drawn from the project's own cables and port names, in the colours of the designer's diagram, as a PDF layer on its own page and an Excel tab with every link",
+    "Outside devices: a carrier's or ISP's router recorded with its links, drawn in the topology, never placed or counted",
+    "A port linked to an outside device shows as in use"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.10/Eagleview-Setup-8.10.exe",
-  "sha256": "4c7d11444a0b2c5a1278753c2db6ed544a4c5df9f769f1a44c55bf33b9766b46",
-  "sizeBytes": 161280841,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.11/Eagleview-Setup-8.11.exe",
+  "sha256": "5534e39680a98f0143567ac9302494ddd0e5eae5ffe142d5a4923b8c5b7a1fa2",
+  "sizeBytes": 161387786,
   "mandatory": false
 }
