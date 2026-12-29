@@ -1,17 +1,23 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.07",
+  "version": "8.08",
   "major": 8,
-  "minor": 7,
-  "counter": 807,
-  "date": "28 December 2026",
+  "minor": 8,
+  "counter": 808,
+  "date": "29 December 2026",
   "notes": [
-    "The Object Library counts transceivers installed in switches for each transceiver model",
-    "A transceiver model's Standard given without its maker's name is matched to the known optic, and an unknown Standard is said"
+    "A project file changed on disk by another program is reloaded by itself; with unsaved changes, Save asks which to keep",
+    "Stack switches in one step: right click a switch in the Detailed Rack, or ask for it; member numbers and stacking cables are set",
+    "FEC on a fiber link: the mode a length needs is planned and shown; a fiber rule step may state it",
+    "Fiber ports are framed in the fiber cable's colour in Rack Switch Ports",
+    "Transceivers installed in devices count and list as placed objects (Detailed View, totals, PDF cover)",
+    "Name prefix by fabric role and switch numbering across the racks of a TER; a switch can be stated as not part of the fabric",
+    "A field changed on every switch of a model updates the model, with no leftover roster entries; Port Type not stated is said",
+    "Requests reuse the project document between them, which lowers their cost"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.07/Eagleview-Setup-8.07.exe",
-  "sha256": "b3c852885773ab06f08b01a6f8a440ceb494da2eba75fa6b411c1740bd0f714b",
-  "sizeBytes": 161023970,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.08/Eagleview-Setup-8.08.exe",
+  "sha256": "8d519ce9afcd3ee3c9b03a38e361e56c010084bf1a0e2073fc488f2fd93c2ecf",
+  "sizeBytes": 161187416,
   "mandatory": false
 }
