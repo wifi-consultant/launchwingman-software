@@ -1,23 +1,20 @@
 {
   "schema": 1,
   "channel": "stable",
-  "version": "8.13",
+  "version": "8.14",
   "major": 8,
-  "minor": 13,
-  "counter": 813,
-  "date": "30 December 2026",
+  "minor": 14,
+  "counter": 814,
+  "date": "31 December 2026",
   "notes": [
-    "Maximum power: a Network Switch, Router, Firewall or Controller model can state its Max Power and what is added to it (nothing, its installed optics, or its optics and the PoE it delivers); shown beside the stated draw as \"230 W / 558 W max\" in the roster and device windows, Excel and the PDF",
-    "Each rack circuit's planning load: what the circuit carries when the other power side is lost, with every device at its maximum, a UPS at its losses (its Online Efficiency) and each PDU's Own Draw; on the PDF rack cards, in Excel and in the context document, beside the normal load",
-    "UPS models take an Online Efficiency (%) and PDU models an Own Draw (W)",
-    "A Router's convention name counts its largest interface group (N540-24Q2C2DD-SYS: WER5424)",
-    "In a rack with its own circuits (A1, A2, B1, B2), a PDU's convention name carries its circuit (PDU-A1) and two UPSs are lettered by the circuit they run on (the one on A1 is UPS-A); Preferences > UPS / PDU Name End (for example MGMT) ends those names in place of -01",
-    "A name you type in an object's window is yours: no naming convention renames it; type the kind's plain default name (WER-01) to give it back to the convention",
-    "When you change the naming Preferences, names that already follow the convention keep their numbers, and a site code at the start of a name (EXS) becomes that object's own Site Code, before anything is renamed",
-    "Editing a transceiver model in its roster now updates the transceivers of that model installed in your switches, routers, firewalls and controllers"
+    "External antennas are objects: an Antenna Roster of antenna models, each Access Point model with its antenna ports and a default antenna set, and an Access Point's window lists the antennas installed on it (for example up to four omni antennas, or one directional antenna)",
+    "The Bill of Materials comes from placed objects only: installed antennas and transceivers count, including the transceivers of outside devices such as a carrier's end of a link",
+    "Excel: new Project Information, Device Naming and Bill of Materials tabs, more Switch Port Map columns (through patch panels, far end) and a rack's equipment listed by power circuit",
+    "A Desktop Access Point now defaults to 0.9 m from the ground",
+    "The SSIDs row is gone from the Access Point and Controller windows"
   ],
-  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.13/Eagleview-Setup-8.13.exe",
-  "sha256": "034415c3f602c7109d0c6159492d92dce44980f931662da3e13d91f5ccf9ecdc",
-  "sizeBytes": 161621771,
+  "installerUrl": "https://github.com/wifi-consultant/eagleview-downloads/releases/download/v8.14/Eagleview-Setup-8.14.exe",
+  "sha256": "a3d43729cad51cc3ee0fd63016fd1184e930b6f64b4cd578ad8ab64f45cee349",
+  "sizeBytes": 161698548,
   "mandatory": false
 }
